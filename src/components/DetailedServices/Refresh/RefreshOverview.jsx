@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import serviceImg from '../../../assets/rifresh_rice_veg_mushroom.png';
 
-const accent = '#1E7D32';
+const accent = '#16a34a';
 
 export default function RefreshOverview() {
   const [email, setEmail] = useState('');
@@ -182,7 +182,7 @@ export default function RefreshOverview() {
           stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
         }
         .rro-updates-card {
-          background: linear-gradient(135deg, #1b5e20 0%, #1E7D32 100%);
+          background: linear-gradient(135deg, #16a34a 0%, #064e3b 100%);
           border-radius: 14px; padding: 28px 24px;
         }
         .rro-updates-title {
@@ -207,11 +207,11 @@ export default function RefreshOverview() {
         }
         .rro-updates-input::placeholder { color: #94a3b8; }
         .rro-updates-btn {
-          padding: 13px 20px; background: #0f172a; color: #ffffff;
+          padding: 13px 20px; background: #f97316; color: #ffffff;
           font-family: 'Outfit', sans-serif; font-size: 14px; font-weight: 700;
           border: none; cursor: pointer; transition: background 0.3s ease; white-space: nowrap;
         }
-        .rro-updates-btn:hover { background: ${accent}; }
+        .rro-updates-btn:hover { background: #ea580c; }
         @media(max-width: 1024px) {
           .rro-container { grid-template-columns: 1fr; }
           .rro-right { position: static; }

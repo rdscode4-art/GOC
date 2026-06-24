@@ -66,7 +66,7 @@ export default function AboutStory() {
           left: 0;
           width: 100%;
           height: 100%;
-          border: 1px solid rgba(80, 121, 247, 0.2);
+          border: 1px solid rgba(16, 185, 129, 0.2);
           border-radius: 12px;
           pointer-events: none;
         }
@@ -93,7 +93,7 @@ export default function AboutStory() {
         .about-story-subtitle {
           font-size: 15px;
           font-weight: 700;
-          color: #5079F7; /* Theme corporate blue accent */
+          color: #16a34a; /* Theme corporate green accent */
           text-transform: uppercase;
           letter-spacing: 2px;
           margin-bottom: 15px;
@@ -134,19 +134,19 @@ export default function AboutStory() {
 
         .about-story-card:hover {
           transform: translateY(-3px);
-          border-color: #5079F7;
-          box-shadow: 0 8px 25px rgba(80, 121, 247, 0.15);
+          border-color: #16a34a;
+          box-shadow: 0 8px 25px rgba(16, 185, 129, 0.15);
         }
 
         .about-story-card-icon {
           width: 40px;
           height: 40px;
-          background-color: rgba(80, 121, 247, 0.12);
+          background-color: rgba(16, 185, 129, 0.12);
           border-radius: 6px;
           display: flex;
           align-items: center;
           justify-content: center;
-          color: #5079F7;
+          color: #16a34a;
           margin-bottom: 16px;
         }
 

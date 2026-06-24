@@ -78,7 +78,7 @@ export default function DigitalFeatures() {
         .rdf-icon-wrap {
           width: 58px;
           height: 58px;
-          background: #083878;
+          background: #16a34a;
           border-radius: 14px 14px 14px 0;
           display: flex;
           align-items: center;
@@ -89,7 +89,7 @@ export default function DigitalFeatures() {
         }
 
         .rdf-card:hover .rdf-icon-wrap {
-          background: #062b5c;
+          background: #16a34a;
           transform: scale(1.05);
         }
 

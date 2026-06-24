@@ -44,7 +44,7 @@ export default function AboutHero() {
         .about-hero-subtitle {
           font-size: 14px;
           font-weight: 700;
-          color: #5079F7;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 1.5px;
           margin-bottom: 16px;
@@ -83,7 +83,7 @@ export default function AboutHero() {
         }
 
         .about-hero-link:hover {
-          color: #5079F7;
+          color: #16a34a;
         }
 
         .about-hero-separator {
@@ -92,7 +92,7 @@ export default function AboutHero() {
         }
 
         .about-hero-active-crumb {
-          color: #5079F7;
+          color: #16a34a;
         }
 
         @media (max-width: 820px) {

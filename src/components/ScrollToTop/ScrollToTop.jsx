@@ -33,7 +33,7 @@ export default function ScrollToTop() {
           right: 30px;
           width: 46px;
           height: 46px;
-          background-color: #5079F7; /* Theme corporate blue */
+          background-color: #16a34a; /* Theme corporate green */
           border-radius: 4px; /* Sleek, crisp slightly rounded square */
           display: flex;
           align-items: center;
@@ -42,7 +42,7 @@ export default function ScrollToTop() {
           cursor: pointer;
           z-index: 9999; /* Always float on very top */
           border: none;
-          box-shadow: 0 4px 12px rgba(80, 121, 247, 0.3);
+          box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
           opacity: 0;
           visibility: hidden;
           transform: translateY(15px);
@@ -56,7 +56,7 @@ export default function ScrollToTop() {
         }
 
         .daltech-scroll-to-top:hover {
-          background-color: #3861df; /* Elegant dark blue hover state */
+          background-color: #15803d; /* Elegant dark green hover state */
           transform: translateY(-4px);
           box-shadow: 0 8px 24px rgba(56, 97, 223, 0.45);
         }

@@ -15,13 +15,13 @@ export default function HomeCTA() {
         .home-cta-container {
           max-width: 1200px;
           margin: 0 auto;
-          background: linear-gradient(135deg, #0c3875 0%, #5079F7 100%);
+          background: linear-gradient(135deg, #065f46 0%, #16a34a 100%);
           border-radius: 32px;
           padding: 80px 40px;
           text-align: center;
           position: relative;
           overflow: hidden;
-          box-shadow: 0 40px 80px rgba(80, 121, 247, 0.2);
+          box-shadow: 0 40px 80px rgba(16, 185, 129, 0.2);
         }
 
         .cta-bg-glow {
@@ -70,7 +70,7 @@ export default function HomeCTA() {
 
         .btn-cta-primary {
           background-color: #ffffff;
-          color: #0c3875;
+          color: #065f46;
           padding: 18px 40px;
           border-radius: 100px;
           font-size: 16px;

@@ -5,7 +5,7 @@ import img03 from '../../assets/03.png';
 import logoImg from '../../assets/logo.png';
 
 export default function WorkProcess() {
-  const steps = [
+  const fallbackSteps = [
     {
       num: '01',
       title: 'Choose Service',
@@ -27,6 +27,20 @@ export default function WorkProcess() {
       desc: 'Enjoy premium quality results delivered directly to your doorstep or your screen.'
     }
   ];
+
+  const [steps, setSteps] = React.useState(fallbackSteps);
+
+  React.useEffect(() => {
+    fetch('http://localhost:5000/api/content')
+      .then(res => res.json())
+      .then(data => {
+        const block = data.find(c => c.sectionId === 'work-process');
+        if (block && block.data && block.data.steps) {
+          setSteps(block.data.steps);
+        }
+      })
+      .catch(err => console.error(err));
+  }, []);
 
   return (
     <>
@@ -58,7 +72,7 @@ export default function WorkProcess() {
         .daltech-process-subtitle {
           font-size: 14px;
           font-weight: 700;
-          color: #5079F7;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 2px;
           display: inline-flex;
@@ -73,7 +87,7 @@ export default function WorkProcess() {
           display: inline-block;
           width: 30px;
           height: 2px;
-          background-color: #5079F7;
+          background-color: #16a34a;
         }
 
         .daltech-process-title {
@@ -119,7 +133,7 @@ export default function WorkProcess() {
           transform: translateX(-50%);
           width: 80px;
           height: 80px;
-          background-color: rgba(80, 121, 247, 0.1); /* Faint blue border outer circle */
+          background-color: rgba(16, 185, 129, 0.1); /* Faint green border outer circle */
           border-radius: 50%;
           display: flex;
           align-items: center;
@@ -131,7 +145,7 @@ export default function WorkProcess() {
         .daltech-process-badge-inner {
           width: 60px;
           height: 60px;
-          background-color: #5079F7; /* Solid theme blue circle */
+          background-color: #16a34a; /* Solid theme green circle */
           border-radius: 50%;
           display: flex;
           align-items: center;
@@ -163,18 +177,18 @@ export default function WorkProcess() {
         /* Hover transitions */
         .daltech-process-card:hover {
           transform: translateY(-8px);
-          box-shadow: 0 20px 40px rgba(80, 121, 247, 0.08);
-          border-color: rgba(80, 121, 247, 0.35);
+          box-shadow: 0 20px 40px rgba(16, 185, 129, 0.08);
+          border-color: rgba(16, 185, 129, 0.35);
         }
 
         .daltech-process-card:hover .daltech-process-badge-outer {
-          background-color: #5079F7; /* Badge outer ring expands and glows on hover */
-          box-shadow: 0 10px 20px rgba(80, 121, 247, 0.1);
+          background-color: #16a34a; /* Badge outer ring expands and glows on hover */
+          box-shadow: 0 10px 20px rgba(16, 185, 129, 0.1);
         }
 
         .daltech-process-card:hover .daltech-process-badge-inner {
           background-color: #ffffff;
-          color: #5079F7;
+          color: #16a34a;
           box-shadow: none;
         }
 
@@ -203,7 +217,7 @@ export default function WorkProcess() {
         .daltech-brand-marquee-container {
           margin-top: 80px;
           padding-top: 50px;
-          border-top: 1px solid rgba(80, 121, 247, 0.08);
+          border-top: 1px solid rgba(16, 185, 129, 0.08);
           width: 100%;
           overflow: hidden;
           position: relative;
@@ -250,9 +264,9 @@ export default function WorkProcess() {
         /* Hover effect */
         .daltech-brand-card:hover {
           transform: translateY(-5px) scale(1.05);
-          border-color: #5079F7;
+          border-color: #16a34a;
           background-color: #ffffff;
-          box-shadow: 0 15px 35px rgba(80, 121, 247, 0.1);
+          box-shadow: 0 15px 35px rgba(16, 185, 129, 0.1);
           opacity: 1;
         }
 

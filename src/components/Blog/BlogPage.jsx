@@ -14,7 +14,7 @@ const getBlogImage = (imageKey) => {
     case 'refreshImg': return refreshImg;
     case 'enterpriseImg': return enterpriseImg;
     default: 
-      if (imageKey && (imageKey.startsWith('http') || imageKey.startsWith('data:'))) {
+      if (imageKey && typeof imageKey === 'string') {
         return imageKey;
       }
       return digitalImg;
@@ -44,12 +44,12 @@ export default function BlogPage() {
 
   const getCategoryColor = (category) => {
     switch (category) {
-      case 'Digital Seva': return '#083878';
+      case 'Digital Seva': return '#16a34a';
       case 'Mobility': return '#178547';
       case 'Laundry India': return '#0F172B';
       case 'RiFresh India': return '#1E7D32';
       case 'RiDeal Enterprise': return '#ec4899';
-      default: return '#083878';
+      default: return '#16a34a';
     }
   };
 
@@ -84,7 +84,7 @@ export default function BlogPage() {
         .rideal-blogpage-subtitle {
           font-size: 15px;
           font-weight: 700;
-          color: #083878;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 2px;
           margin-bottom: 15px;
@@ -138,8 +138,8 @@ export default function BlogPage() {
         }
 
         .rideal-blogpage-filter-pill.active {
-          background-color: #083878;
-          border-color: #083878;
+          background-color: #16a34a;
+          border-color: #16a34a;
           color: #ffffff;
           box-shadow: 0 8px 16px rgba(8, 56, 120, 0.15);
         }
@@ -263,7 +263,7 @@ export default function BlogPage() {
         }
 
         .blogpage-card:hover .blogpage-card-title {
-          color: #083878;
+          color: #16a34a;
         }
 
         .blogpage-excerpt {
@@ -318,7 +318,7 @@ export default function BlogPage() {
         .blogpage-read-link {
           font-size: 13px;
           font-weight: 700;
-          color: #083878;
+          color: #16a34a;
           display: flex;
           align-items: center;
           gap: 5px;
@@ -330,7 +330,7 @@ export default function BlogPage() {
         }
 
         .blogpage-read-link:hover {
-          color: #062b5c;
+          color: #16a34a;
           transform: translateX(2px);
         }
 

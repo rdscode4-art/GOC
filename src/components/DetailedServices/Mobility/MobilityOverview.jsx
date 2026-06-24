@@ -104,7 +104,7 @@ export default function MobilityOverview() {
         .rmo-bar { display: flex; gap: 5px; margin-bottom: 20px; }
         .rmo-bar span {
           display: block; height: 4px; border-radius: 2px;
-          background: #178547;
+          background: #16a34a;
         }
         .rmo-bar span:nth-child(1) { width: 40px; }
         .rmo-bar span:nth-child(2) { width: 20px; opacity: 0.5; }
@@ -129,7 +129,7 @@ export default function MobilityOverview() {
           font-size: 14px; font-weight: 700; color: #334155;
         }
         .rmo-feature-icon {
-          width: 22px; height: 22px; background: #178547;
+          width: 22px; height: 22px; background: #16a34a;
           border-radius: 50%; display: flex; align-items: center;
           justify-content: center; flex-shrink: 0;
         }
@@ -149,7 +149,7 @@ export default function MobilityOverview() {
           font-size: 20px; font-weight: 800; color: #0f172a; margin: 0 0 8px;
         }
         .rmo-services-bar {
-          width: 40px; height: 3px; background: #178547;
+          width: 40px; height: 3px; background: #16a34a;
           border-radius: 2px; margin-bottom: 20px;
         }
         .rmo-links {
@@ -161,13 +161,13 @@ export default function MobilityOverview() {
           padding: 13px 16px; background: #ffffff; border: 1px solid #e2e8f0;
           border-radius: 8px; text-decoration: none; transition: all 0.3s ease; gap: 10px;
         }
-        .rmo-link:hover { background: #178547; border-color: #178547; transform: translateX(4px); }
+        .rmo-link:hover { background: #16a34a; border-color: #16a34a; transform: translateX(4px); }
         .rmo-link-label {
           font-size: 14px; font-weight: 700; color: #334155; transition: color 0.3s;
         }
         .rmo-link:hover .rmo-link-label { color: #ffffff; }
         .rmo-link-arrow {
-          width: 32px; height: 32px; background: #178547;
+          width: 32px; height: 32px; background: #16a34a;
           border-radius: 6px; display: flex; align-items: center;
           justify-content: center; flex-shrink: 0; transition: background 0.3s;
         }
@@ -177,14 +177,14 @@ export default function MobilityOverview() {
           stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
         }
         .rmo-updates-card {
-          background: linear-gradient(135deg, #0a4223 0%, #178547 100%);
+          background: linear-gradient(135deg, #16a34a 0%, #064e3b 100%);
           border-radius: 14px; padding: 28px 24px;
         }
         .rmo-updates-title {
           font-size: 22px; font-weight: 800; color: #ffffff; margin: 0 0 6px;
         }
         .rmo-updates-bar {
-          width: 36px; height: 3px; background: #178547;
+          width: 36px; height: 3px; background: #16a34a;
           border-radius: 2px; margin-bottom: 14px;
         }
         .rmo-updates-desc {
@@ -202,11 +202,11 @@ export default function MobilityOverview() {
         }
         .rmo-updates-input::placeholder { color: #94a3b8; }
         .rmo-updates-btn {
-          padding: 13px 20px; background: #0f172a; color: #ffffff;
+          padding: 13px 20px; background: #f97316; color: #ffffff;
           font-family: 'Outfit', sans-serif; font-size: 14px; font-weight: 700;
           border: none; cursor: pointer; transition: background 0.3s ease; white-space: nowrap;
         }
-        .rmo-updates-btn:hover { background: #178547; }
+        .rmo-updates-btn:hover { background: #ea580c; }
         @media(max-width: 1024px) {
           .rmo-container { grid-template-columns: 1fr; }
           .rmo-right { position: static; }

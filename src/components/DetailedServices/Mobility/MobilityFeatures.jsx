@@ -60,12 +60,12 @@ export default function MobilityFeatures() {
         .rmf-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 60px; }
         .rmf-card { display: flex; align-items: flex-start; gap: 20px; }
         .rmf-icon-wrap {
-          width: 58px; height: 58px; background: #4CAF50;
+          width: 58px; height: 58px; background: #16a34a;
           border-radius: 14px 14px 14px 0;
           display: flex; align-items: center; justify-content: center;
           color: #ffffff; flex-shrink: 0; transition: all 0.3s ease;
         }
-        .rmf-card:hover .rmf-icon-wrap { background: #388E3C; transform: scale(1.05); }
+        .rmf-card:hover .rmf-icon-wrap { background: #16a34a; transform: scale(1.05); }
         .rmf-icon-wrap svg { width: 26px; height: 26px; }
         .rmf-content { display: flex; flex-direction: column; gap: 6px; }
         .rmf-title { font-size: 18px; font-weight: 800; color: #0f172a; margin: 0; }

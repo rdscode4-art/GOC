@@ -38,7 +38,7 @@ export default function StatsBanner() {
     <>
       <style>{`
         .stats-banner-wrapper {
-          background-color: #5079F7;
+          background-color: #16a34a;
           padding: 12px 0;
           display: flex;
           justify-content: center;

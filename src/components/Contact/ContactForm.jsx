@@ -70,7 +70,7 @@ export default function ContactForm() {
         .contact-form-subtitle {
           font-size: 14px;
           font-weight: 700;
-          color: #5079F7;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 1.5px;
           margin-bottom: 16px;
@@ -84,7 +84,7 @@ export default function ContactForm() {
           display: inline-block;
           width: 40px;
           height: 2px;
-          background-color: #5079F7;
+          background-color: #16a34a;
         }
 
         .contact-form-title {
@@ -120,7 +120,7 @@ export default function ContactForm() {
         .contact-feature-dot {
           width: 10px;
           height: 10px;
-          background-color: #5079F7;
+          background-color: #16a34a;
           border-radius: 50%;
           flex-shrink: 0;
         }
@@ -187,9 +187,9 @@ export default function ContactForm() {
 
         .contact-form-input:focus,
         .contact-form-textarea:focus {
-          border-color: #5079F7;
+          border-color: #16a34a;
           background-color: #ffffff;
-          box-shadow: 0 0 0 3px rgba(80, 121, 247, 0.12);
+          box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.12);
         }
 
         .contact-form-textarea {
@@ -200,7 +200,7 @@ export default function ContactForm() {
         .contact-submit-btn {
           width: 100%;
           padding: 16px 32px;
-          background-color: #5079F7;
+          background-color: #16a34a;
           color: #ffffff;
           font-family: 'Outfit', sans-serif;
           font-size: 16px;
@@ -213,11 +213,11 @@ export default function ContactForm() {
           justify-content: center;
           gap: 10px;
           transition: all 0.35s cubic-bezier(0.25, 1, 0.5, 1);
-          box-shadow: 0 6px 20px rgba(80, 121, 247, 0.3);
+          box-shadow: 0 6px 20px rgba(16, 185, 129, 0.3);
         }
 
         .contact-submit-btn:hover {
-          background-color: #3861df;
+          background-color: #15803d;
           transform: translateY(-2px);
           box-shadow: 0 10px 28px rgba(56, 97, 223, 0.4);
         }

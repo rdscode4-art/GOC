@@ -71,7 +71,7 @@ export default function LaundaryOverview() {
     }
   };
 
-  const accent = '#0F172B';
+  const accent = '#16a34a';
 
   return (
     <>
@@ -182,7 +182,7 @@ export default function LaundaryOverview() {
           stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
         }
         .rlo-updates-card {
-          background: linear-gradient(135deg, #1e293b 0%, #0F172B 100%);
+          background: linear-gradient(135deg, #16a34a 0%, #064e3b 100%);
           border-radius: 14px; padding: 28px 24px;
         }
         .rlo-updates-title {
@@ -207,11 +207,11 @@ export default function LaundaryOverview() {
         }
         .rlo-updates-input::placeholder { color: #94a3b8; }
         .rlo-updates-btn {
-          padding: 13px 20px; background: #0f172a; color: #ffffff;
+          padding: 13px 20px; background: #f97316; color: #ffffff;
           font-family: 'Outfit', sans-serif; font-size: 14px; font-weight: 700;
           border: none; cursor: pointer; transition: background 0.3s ease; white-space: nowrap;
         }
-        .rlo-updates-btn:hover { background: ${accent}; }
+        .rlo-updates-btn:hover { background: #ea580c; }
         @media(max-width: 1024px) {
           .rlo-container { grid-template-columns: 1fr; }
           .rlo-right { position: static; }

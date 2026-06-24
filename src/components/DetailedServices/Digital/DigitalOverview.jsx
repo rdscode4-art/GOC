@@ -121,7 +121,7 @@ export default function DigitalOverview() {
         }
         .rdo-bar span {
           display: block; height: 4px; border-radius: 2px;
-          background: #083878;
+          background: #16a34a;
         }
         .rdo-bar span:nth-child(1) { width: 40px; }
         .rdo-bar span:nth-child(2) { width: 20px; opacity: 0.5; }
@@ -169,7 +169,7 @@ export default function DigitalOverview() {
 
         .rdo-feature-icon {
           width: 22px; height: 22px;
-          background: #083878;
+          background: #16a34a;
           border-radius: 50%;
           display: flex;
           align-items: center;
@@ -211,7 +211,7 @@ export default function DigitalOverview() {
 
         .rdo-services-bar {
           width: 40px; height: 3px;
-          background: #083878;
+          background: #16a34a;
           border-radius: 2px;
           margin-bottom: 20px;
         }
@@ -238,8 +238,8 @@ export default function DigitalOverview() {
         }
 
         .rdo-link:hover {
-          background: #083878;
-          border-color: #083878;
+          background: #16a34a;
+          border-color: #16a34a;
           transform: translateX(4px);
         }
 
@@ -254,7 +254,7 @@ export default function DigitalOverview() {
 
         .rdo-link-arrow {
           width: 32px; height: 32px;
-          background: #083878;
+          background: #16a34a;
           border-radius: 6px;
           display: flex;
           align-items: center;
@@ -275,7 +275,7 @@ export default function DigitalOverview() {
 
         /* Get Updates card */
         .rdo-updates-card {
-          background: linear-gradient(135deg, #083878 0%, #062b5c 100%);
+          background: linear-gradient(135deg, #16a34a 0%, #064e3b 100%);
           border-radius: 14px;
           padding: 28px 24px;
         }
@@ -289,7 +289,7 @@ export default function DigitalOverview() {
 
         .rdo-updates-bar {
           width: 36px; height: 3px;
-          background: #5079F7;
+          background: #16a34a;
           border-radius: 2px;
           margin-bottom: 14px;
         }
@@ -325,8 +325,7 @@ export default function DigitalOverview() {
         .rdo-updates-input::placeholder { color: #94a3b8; }
 
         .rdo-updates-btn {
-          padding: 13px 20px;
-          background: #0f172a;
+          padding: 13px 20px; background: #f97316;
           color: #ffffff;
           font-family: 'Outfit', sans-serif;
           font-size: 14px;
@@ -337,7 +336,7 @@ export default function DigitalOverview() {
           white-space: nowrap;
         }
 
-        .rdo-updates-btn:hover { background: #083878; }
+        .rdo-updates-btn:hover { background: #ea580c; }
 
         @media(max-width: 1024px) {
           .rdo-container { grid-template-columns: 1fr; }

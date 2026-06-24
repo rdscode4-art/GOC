@@ -55,7 +55,7 @@ export default function DigitalHero() {
           position: absolute;
           left: 0; top: 0;
           width: 5px; height: 100%;
-          background-color: #083878;
+          background-color: #16a34a;
           z-index: 3;
         }
         .rdh-container {
@@ -69,7 +69,7 @@ export default function DigitalHero() {
         .rdh-subt {
           font-size: 13px;
           font-weight: 700;
-          color: #083878;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 3px;
           display: flex;
@@ -80,7 +80,7 @@ export default function DigitalHero() {
         .rdh-subt-line {
           display: inline-block;
           width: 30px; height: 2px;
-          background: #083878;
+          background: #16a34a;
           border-radius: 2px;
         }
         .rdh-title {
@@ -102,7 +102,7 @@ export default function DigitalHero() {
         .rdh-crumbs a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.25s; }
         .rdh-crumbs a:hover { color: #fff; }
         .rdh-sep { color: rgba(255,255,255,0.3); }
-        .rdh-active { color: #083878; font-weight: 700; }
+        .rdh-active { color: #16a34a; font-weight: 700; }
         @media(max-width:820px) {
           .rdh-section { height: 280px; }
           .rdh-container { padding: 0 20px; }

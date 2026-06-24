@@ -2,63 +2,85 @@ import React from 'react';
 
 const services = [
   {
-    title: 'Wash & Fold',
-    badge: 'Everyday',
-    image: 'https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=800&q=80',
-    price: '₹99/kg',
-    desc: 'Perfect for your everyday laundry needs. Clothes are washed with hygienic, eco-friendly detergents and perfectly folded.',
-    features: ['Eco Detergents', 'Fabric Softener', 'Neat Folding', '24Hr Delivery']
-  },
+const fallbackServices = [
   {
     title: 'Premium Dry Cleaning',
-    badge: 'Premium',
-    image: 'https://images.unsplash.com/photo-1604335399105-a0c58d2aa2b0?auto=format&fit=crop&w=800&q=80',
-    price: '₹299/pc',
-    desc: 'Expert care for your delicate fabrics, suits, and ethnic wear. We use safe chemical processes to remove tough stains.',
-    features: ['Stain Removal', 'Color Protect', 'Suit & Silk Care', 'Hanger Pack']
+    badge: 'Popular',
+    image: 'https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=800&q=80',
+    price: 'From ₹99',
+    desc: 'Expert care for your delicate fabrics, suits, and ethnic wear. We use eco-friendly solvents that remove tough stains without damaging threads.',
+    features: ['Stain Removal', 'Color Preservation', 'Hand Pressed', 'Eco-Friendly']
   },
   {
-    title: 'Steam Ironing',
-    badge: 'Crisp',
-    image: 'https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=800&q=80',
-    price: '₹20/pc',
-    desc: 'Professional steam pressing that removes deep wrinkles while protecting fabric texture. Delivered crisp and ready to wear.',
-    features: ['High-Pressure Steam', 'No Burn Mark', 'Collar Stiffening', 'Quick Service']
+    title: 'Wash & Fold / Iron',
+    badge: 'Daily Needs',
+    image: 'https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=800&q=80',
+    price: '₹49/kg',
+    desc: 'Perfect for your daily wear. Hygienic machine washing, precise tumble drying, and crisp steam ironing delivered right to your doorstep.',
+    features: ['Antiseptic Wash', 'Crisp Steam Iron', 'Neat Folding', 'Fragrant Finish']
   },
   {
-    title: 'Shoe & Leather Care',
-    badge: 'Specialty',
-    image: 'https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80',
-    price: '₹499/pair',
-    desc: 'Deep cleaning, polishing, and restoration for your premium leather shoes, jackets, and luxury handbags.',
-    features: ['Deep Cleaning', 'Leather Polish', 'Stain Removal', 'Odor Control']
+    title: 'Shoe & Bag Spa',
+    badge: 'Specialized',
+    image: 'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80',
+    price: 'From ₹299',
+    desc: 'Revitalize your favorite sneakers, leather shoes, and luxury handbags. Deep cleaning, conditioning, and color restoration services.',
+    features: ['Leather Care', 'Deep Scrubbing', 'Deodorizing', 'Shine Restoration']
+  },
+  {
+    title: 'Carpet & Upholstery',
+    badge: 'Home Care',
+    image: 'https://images.unsplash.com/photo-1527515862127-a4fc05baf7a5?auto=format&fit=crop&w=800&q=80',
+    price: 'From ₹499',
+    desc: 'Professional deep extraction cleaning for carpets, sofas, and curtains. We eliminate dust mites, allergens, and stubborn pet stains.',
+    features: ['Deep Extraction', 'Allergen Removal', 'Pet Stain Experts', 'On-Site Service']
+  },
+  {
+    title: 'Express 24Hr Delivery',
+    badge: 'Fast Track',
+    image: 'https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=800&q=80',
+    price: '+₹150',
+    desc: 'In a rush? Opt for our express service and get your washed, ironed, or dry-cleaned clothes delivered back within 24 hours.',
+    features: ['Priority Processing', 'Dedicated Staff', 'Same Quality', 'Instant Updates']
   },
   {
     title: 'Commercial Laundry',
     badge: 'B2B',
-    image: 'https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=800&q=80',
-    price: 'Custom',
-    desc: 'Bulk laundry solutions tailored for hotels, hospitals, and salons. We ensure high hygiene standards with prompt turnaround.',
-    features: ['Bulk Discounts', 'Hospital Grade Hygiene', 'Daily Pickup', 'Linen Care']
-  },
-  {
-    title: 'Carpet & Upholstery',
-    badge: 'Home',
-    image: 'https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=800&q=80',
-    price: '₹999/pc',
-    desc: 'Deep vacuuming and shampooing for carpets, sofas, and curtains directly at your home or at our facility.',
-    features: ['Dust Mite Removal', 'Deep Shampooing', 'Color Safe', 'Home Service']
+    image: 'https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=800&q=80',
+    price: 'Custom Bulk',
+    desc: 'Reliable bulk laundry solutions for hotels, hospitals, salons, and hostels. Strict hygiene protocols and daily pickup/drop schedules.',
+    features: ['Bulk Discounts', 'Hospital Grade', 'Inventory Tracking', 'Daily Pickups']
   }
 ];
 
 export default function ServiceLaundary() {
+  const [services, setServices] = React.useState(fallbackServices);
+  const [headerData, setHeaderData] = React.useState({
+    title: 'Professional Care for Your Wardrobe',
+    subtitle: 'Laundry India',
+    desc: 'Hygienic, eco-friendly, and ultra-convenient laundry and dry-cleaning services. Schedule a pickup, and leave the stains to us.'
+  });
+
+  React.useEffect(() => {
+    fetch('http://localhost:5000/api/content')
+      .then(res => res.json())
+      .then(data => {
+        const block = data.find(c => c.sectionId === 'service-laundary');
+        if (block && block.data) {
+          if (block.data.items) setServices(block.data.items);
+          if (block.data.header) setHeaderData(block.data.header);
+        }
+      })
+      .catch(err => console.error(err));
+  }, []);
+
   return (
     <>
       <style>{`
         /* Hero */
         .svc-hero-section { background-color: #050505; padding: 120px 40px 70px; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.1); font-family: 'Outfit', sans-serif; }
         .svc-hero-inner { max-width: 1300px; margin: 0 auto; position: relative; z-index: 2; }
-        .svc-hero-subt { font-size: 14px; font-weight: 700; color: #8B5CF6; text-transform: uppercase; letter-spacing: 1.5px; display: block; margin-bottom: 14px; }
+        .svc-hero-subt { font-size: 14px; font-weight: 700; color: #F59E0B; text-transform: uppercase; letter-spacing: 1.5px; display: block; margin-bottom: 14px; }
         .svc-hero-h1 { font-size: clamp(34px, 5vw, 54px); font-weight: 800; color: #ffffff; letter-spacing: -1.5px; line-height: 1.1; margin: 0 0 20px; }
         .svc-hero-desc { color: #94a3b8; max-width: 600px; margin: 0 auto 30px; font-size: 16px; line-height: 1.6; }
         
@@ -105,7 +127,7 @@ export default function ServiceLaundary() {
           font-weight: 700; 
           background: rgba(15,23,42,0.85); 
           backdrop-filter: blur(8px);
-          color: #8B5CF6; 
+          color: #F59E0B; 
           padding: 6px 14px; 
           border-radius: 6px; 
           text-transform: uppercase;
@@ -123,7 +145,7 @@ export default function ServiceLaundary() {
         .svc-card-desc { font-size: 14px; color: #94a3b8; line-height: 1.6; margin-bottom: 24px; flex: 1; }
         
         .svc-card-features { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-        .svc-feature-tag { font-size: 12px; font-weight: 600; background: rgba(139, 92, 246, 0.1); color: #a78bfa; padding: 6px 12px; border-radius: 20px; border: 1px solid rgba(139, 92, 246, 0.15); }
+        .svc-feature-tag { font-size: 12px; font-weight: 600; background: rgba(139, 92, 246, 0.1); color: #f97316; padding: 6px 12px; border-radius: 20px; border: 1px solid rgba(139, 92, 246, 0.15); }
         
         .svc-card-footer {
           display: flex;
@@ -133,10 +155,10 @@ export default function ServiceLaundary() {
           padding-top: 20px;
           margin-top: auto;
         }
-        .svc-card-price { font-size: 24px; font-weight: 800; color: #8B5CF6; }
+        .svc-card-price { font-size: 24px; font-weight: 800; color: #F59E0B; }
         .svc-card-btn { 
           background: rgba(139, 92, 246, 0.1); 
-          color: #8B5CF6; 
+          color: #F59E0B; 
           font-size: 14px; 
           font-weight: 700; 
           padding: 10px 18px; 
@@ -145,7 +167,7 @@ export default function ServiceLaundary() {
           transition: all 0.3s ease; 
           border: 1px solid rgba(139, 92, 246, 0.2);
         }
-        .svc-card-btn:hover { background: #8B5CF6; color: #ffffff; }
+        .svc-card-btn:hover { background: #F59E0B; color: #ffffff; }
 
         @media(max-width:1024px){ .svc-grid{ grid-template-columns: repeat(2,1fr); } }
         @media(max-width:768px){ 
@@ -158,9 +180,9 @@ export default function ServiceLaundary() {
       {/* Hero */}
       <section className="svc-hero-section">
         <div className="svc-hero-inner">
-          <span className="svc-hero-subt">RiDeal Laundry</span>
-          <h1 className="svc-hero-h1">Premium Garment Care</h1>
-          <p className="svc-hero-desc">From everyday wash & fold to premium dry cleaning, we handle your garments with the utmost care, delivered right to your doorstep.</p>
+          <span className="svc-hero-subt">{headerData.subtitle}</span>
+          <h1 className="svc-hero-h1">{headerData.title}</h1>
+          <p className="svc-hero-desc">{headerData.desc}</p>
         </div>
       </section>
 

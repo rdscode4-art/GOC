@@ -57,7 +57,7 @@ export default function RefreshMoreInfo() {
           cursor: pointer; font-family: 'Outfit', sans-serif; font-size: 16px;
           font-weight: 700; text-align: left; transition: all 0.3s ease; gap: 12px;
         }
-        .rrmi-acc-item.open .rrmi-acc-trigger { background: #1E7D32; color: #ffffff; }
+        .rrmi-acc-item.open .rrmi-acc-trigger { background: #16a34a; color: #ffffff; }
         .rrmi-acc-item:not(.open) .rrmi-acc-trigger { color: #0f172a; background: #f8fafc; }
         .rrmi-acc-item:not(.open) .rrmi-acc-trigger:hover { background: #f1f5f9; }
         .rrmi-acc-icon {

@@ -88,14 +88,14 @@ export default function ContactInfo() {
           left: 0;
           width: 0%;
           height: 3px;
-          background-color: #5079F7;
+          background-color: #16a34a;
           transition: width 0.35s ease;
         }
 
         .contact-info-card:hover {
           transform: translateY(-6px);
           box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
-          border-color: #5079F7;
+          border-color: #16a34a;
         }
 
         .contact-info-card:hover::after {
@@ -105,7 +105,7 @@ export default function ContactInfo() {
         .contact-info-icon {
           width: 52px;
           height: 52px;
-          background-color: #5079F7;
+          background-color: #16a34a;
           border-radius: 12px;
           display: flex;
           align-items: center;
@@ -116,7 +116,7 @@ export default function ContactInfo() {
         }
 
         .contact-info-card:hover .contact-info-icon {
-          background-color: #3861df;
+          background-color: #15803d;
           transform: scale(1.05);
         }
 
@@ -147,7 +147,7 @@ export default function ContactInfo() {
         }
 
         .contact-info-line a:hover {
-          color: #5079F7;
+          color: #16a34a;
         }
 
         @media (max-width: 1024px) {

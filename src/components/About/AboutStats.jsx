@@ -43,8 +43,8 @@ export default function AboutStats() {
           overflow: hidden;
           font-family: 'Outfit', sans-serif;
           color: #0f172a;
-          border-top: 1px solid rgba(80, 121, 247, 0.2);
-          border-bottom: 1px solid rgba(80, 121, 247, 0.2);
+          border-top: 1px solid rgba(16, 185, 129, 0.2);
+          border-bottom: 1px solid rgba(16, 185, 129, 0.2);
         }
 
         .stats-banner-container {
@@ -106,7 +106,7 @@ export default function AboutStats() {
           letter-spacing: -0.5px;
         }
 
-        /* Sub/Superscript text unit styled white/blue exactly like mockup */
+        /* Sub/Superscript text unit styled white/green exactly like mockup */
         .stats-banner-unit {
           font-size: 15px;
           font-weight: 700;

@@ -57,7 +57,7 @@ export default function LaundaryMoreInfo() {
           cursor: pointer; font-family: 'Outfit', sans-serif; font-size: 16px;
           font-weight: 700; text-align: left; transition: all 0.3s ease; gap: 12px;
         }
-        .rlmi-acc-item.open .rlmi-acc-trigger { background: #0F172B; color: #ffffff; }
+        .rlmi-acc-item.open .rlmi-acc-trigger { background: #16a34a; color: #ffffff; }
         .rlmi-acc-item:not(.open) .rlmi-acc-trigger { color: #0f172a; background: #f8fafc; }
         .rlmi-acc-item:not(.open) .rlmi-acc-trigger:hover { background: #f1f5f9; }
         .rlmi-acc-icon {

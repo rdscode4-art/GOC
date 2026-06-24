@@ -31,8 +31,8 @@ export default function Properties() {
             <svg viewBox="0 0 100 100" className="cover-svg-layer">
               <defs>
                 <linearGradient id="d-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stopColor="#083878" />
-                  <stop offset="100%" stopColor="#1a52a3" />
+                  <stop offset="0%" stopColor="#16a34a" />
+                  <stop offset="100%" stopColor="#15803d" />
                 </linearGradient>
               </defs>
               <rect width="100" height="100" fill="url(#d-grad-1)" />
@@ -46,7 +46,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#083878" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -67,7 +67,7 @@ export default function Properties() {
           <div className="card-cover-art d-theme">
             <svg viewBox="0 0 100 100" className="cover-svg-layer">
               <rect width="100" height="100" fill="url(#d-grad-1)" />
-              <path d="M15 80 L35 60 L55 65 L85 25" stroke="#083878" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" fill="none" opacity="0.3" />
+              <path d="M15 80 L35 60 L55 65 L85 25" stroke="#16a34a" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" fill="none" opacity="0.3" />
               <path d="M15 80 L35 60 L55 65 L85 25" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
               <circle cx="85" cy="25" r="5" fill="#ffffff" />
               <circle cx="85" cy="25" r="9" stroke="#ffffff" strokeWidth="1.5" fill="none" />
@@ -78,7 +78,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#083878" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -103,13 +103,13 @@ export default function Properties() {
               <path d="M35 35 H65 V65 Z" fill="rgba(255,255,255,0.15)" />
               <path d="M35 35 L65 65" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" />
               <circle cx="35" cy="35" r="6" fill="#ffffff" />
-              <circle cx="65" cy="65" r="6" fill="#083878" stroke="#ffffff" strokeWidth="2" />
+              <circle cx="65" cy="65" r="6" fill="#16a34a" stroke="#ffffff" strokeWidth="2" />
             </svg>
           </div>
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#083878" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -138,7 +138,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#083878" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -162,13 +162,13 @@ export default function Properties() {
               <circle cx="50" cy="50" r="30" stroke="rgba(255,255,255,0.25)" strokeWidth="2" fill="none" />
               <circle cx="50" cy="50" r="15" stroke="rgba(255,255,255,0.4)" strokeWidth="1.5" fill="none" />
               <path d="M50 20 C40 20 35 28 35 38 C35 50 50 70 50 70 C50 70 65 50 65 38 C65 28 60 20 50 20 Z" fill="#ffffff" />
-              <circle cx="50" cy="35" r="5" fill="#083878" />
+              <circle cx="50" cy="35" r="5" fill="#16a34a" />
             </svg>
           </div>
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#083878" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -200,7 +200,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#083878" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -758,7 +758,7 @@ export default function Properties() {
     const staticList = staticProperties[cat] || [];
     const found = staticList.find(item => item.id === card.coverKey || item.id === card.id);
     return found ? found.cover : (
-      <div className="card-cover-art" style={{ background: 'linear-gradient(135deg, #5079F7, #3861df)' }}>
+      <div className="card-cover-art" style={{ background: 'linear-gradient(135deg, #16a34a, #15803d)' }}>
         <svg viewBox="0 0 100 100" className="cover-svg-layer">
           <rect width="100" height="100" fill="#cbd5e1" />
         </svg>
@@ -844,7 +844,7 @@ export default function Properties() {
         .daltech-properties-subtitle {
           font-size: 14px;
           font-weight: 700;
-          color: #5079F7; /* Theme corporate blue */
+          color: #16a34a; /* Theme corporate green */
           text-transform: uppercase;
           letter-spacing: 1.5px;
           margin-bottom: 12px;
@@ -888,13 +888,13 @@ export default function Properties() {
         }
 
         .daltech-switcher-btn.inactive:hover {
-          color: #5079F7;
-          background-color: rgba(80, 121, 247, 0.05);
+          color: #16a34a;
+          background-color: rgba(16, 185, 129, 0.05);
         }
 
-        /* Active Tab Digital Style (Theme Blue '#083878') */
+        /* Active Tab Digital Style (Theme green '#16a34a') */
         .daltech-switcher-btn.active-digital {
-          background-color: #083878;
+          background-color: #16a34a;
           color: #ffffff;
           box-shadow: 0 4px 15px rgba(8, 56, 120, 0.25);
         }
@@ -1102,7 +1102,7 @@ export default function Properties() {
         }
 
         .daltech-property-card:hover .property-card-title {
-          color: #5079F7; /* Hover title color set to theme corporate blue */
+          color: #16a34a; /* Hover title color set to theme corporate green */
         }
 
         /* Specs / Info Row */
@@ -1126,7 +1126,7 @@ export default function Properties() {
           width: 14px;
           height: 14px;
           fill: none;
-          stroke: #5079F7; /* Pinpoint indicator set to theme corporate blue */
+          stroke: #16a34a; /* Pinpoint indicator set to theme corporate green */
           stroke-width: 2.2;
           stroke-linecap: round;
         }
@@ -1143,17 +1143,17 @@ export default function Properties() {
 
         .property-category-badge.digital-badge {
           background-color: rgba(59, 130, 246, 0.15);
-          color: #3b82f6; /* Blue badge for Digital Seva */
+          color: #16a34a; /* green badge for Digital Seva */
         }
 
         .property-category-badge.mobility-badge {
           background-color: rgba(16, 185, 129, 0.15);
-          color: #10b981; /* Green badge for Mobility */
+          color: #16a34a; /* Green badge for Mobility */
         }
 
         .property-category-badge.laundary-badge {
-          background-color: rgba(80, 121, 247, 0.15);
-          color: #5079F7; /* Corporate blue badge for Laundry */
+          background-color: rgba(16, 185, 129, 0.15);
+          color: #16a34a; /* Corporate green badge for Laundry */
         }
 
         .property-category-badge.refresh-badge {
@@ -1240,8 +1240,8 @@ export default function Properties() {
       <section className="daltech-properties-section">
         {/* Properties Section Header */}
         <div className="daltech-properties-header reveal-up">
-          <span className="daltech-properties-subtitle">Explore Our Offerings</span>
-          <h2 className="daltech-properties-title">RiDeal Group Services</h2>
+          <span className="daltech-properties-subtitle">Our Multi-Vertical Ecosystem</span>
+          <h2 className="daltech-properties-title">Premium Services Tailored For India</h2>
 
           {/* Filter Tab Switcher (RiDeal Digital Seva / RiDeal Mobility / RiDeal Laundry India / RiDeal Refresh India) */}
           <div className="daltech-properties-switcher">

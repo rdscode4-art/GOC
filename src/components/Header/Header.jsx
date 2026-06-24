@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import logo from '../../assets/logo1.png';
+import logo from '../../assets/Logo (2).png';
 import digitalImg from '../../assets/tech_collaboration.png';
 import mobilityImg from '../../assets/mobility_cabs_bikes.png';
 import laundryImg from '../../assets/laundry_machine_iron.png';
@@ -78,7 +78,7 @@ export default function Header({ currentPage }) {
           margin: 0;
           padding: 0;
           box-sizing: border-box;
-          --corporate-blue: #5079F7;
+          --corporate-green: #16a34a;
           --dark-text: #0f172a;
           --light-text: #ffffff;
           --gray-subtext: #475569;
@@ -197,14 +197,14 @@ export default function Header({ currentPage }) {
 
         .daltech-nav-link:hover,
         .daltech-nav-item.active .daltech-nav-link {
-          color: var(--corporate-blue);
-          background-color: rgba(80, 121, 247, 0.08);
+          color: var(--corporate-green);
+          background-color: rgba(16, 185, 129, 0.08);
         }
 
         .daltech-navbar.is-sticky .daltech-nav-link:hover,
         .daltech-navbar.is-sticky .daltech-nav-item.active .daltech-nav-link {
-          color: var(--corporate-blue);
-          background-color: rgba(80, 121, 247, 0.08);
+          color: var(--corporate-green);
+          background-color: rgba(16, 185, 129, 0.08);
         }
 
         .daltech-caret-svg {
@@ -277,8 +277,8 @@ export default function Header({ currentPage }) {
         }
 
         .daltech-dropdown-link:hover {
-          background-color: rgba(80, 121, 247, 0.08);
-          color: var(--corporate-blue);
+          background-color: rgba(16, 185, 129, 0.08);
+          color: var(--corporate-green);
           padding-left: 16px;
         }
 
@@ -291,14 +291,14 @@ export default function Header({ currentPage }) {
 
         /* CTA button */
         .btn-header-cta {
-          background-color: var(--corporate-blue);
+          background-color: var(--corporate-green);
           color: #ffffff;
           padding: 10px 22px;
           font-size: 14px;
           font-weight: 700;
           border-radius: 8px;
           text-decoration: none;
-          box-shadow: 0 4px 15px rgba(80, 121, 247, 0.15);
+          box-shadow: 0 4px 15px rgba(16, 185, 129, 0.15);
           transition: var(--transition-ease);
           white-space: nowrap;
           border: none;
@@ -306,9 +306,9 @@ export default function Header({ currentPage }) {
         }
 
         .btn-header-cta:hover {
-          background-color: #3b5ccc;
+          background-color: #059669;
           transform: translateY(-2px);
-          box-shadow: 0 6px 20px rgba(80, 121, 247, 0.25);
+          box-shadow: 0 6px 20px rgba(16, 185, 129, 0.25);
         }
 
         .daltech-search-trigger {
@@ -330,13 +330,13 @@ export default function Header({ currentPage }) {
         }
 
         .daltech-search-trigger:hover {
-          background-color: rgba(80, 121, 247, 0.08);
-          color: var(--corporate-blue);
+          background-color: rgba(16, 185, 129, 0.08);
+          color: var(--corporate-green);
         }
 
         .daltech-navbar.is-sticky .daltech-search-trigger:hover {
-          background-color: rgba(80, 121, 247, 0.08);
-          color: var(--corporate-blue);
+          background-color: rgba(16, 185, 129, 0.08);
+          color: var(--corporate-green);
         }
 
         .daltech-search-icon {
@@ -364,11 +364,11 @@ export default function Header({ currentPage }) {
         }
 
         .daltech-hamburger:hover {
-          background-color: rgba(80, 121, 247, 0.08);
+          background-color: rgba(16, 185, 129, 0.08);
         }
 
         .daltech-navbar.is-sticky .daltech-hamburger:hover {
-          background-color: rgba(80, 121, 247, 0.08);
+          background-color: rgba(16, 185, 129, 0.08);
         }
 
         .daltech-hamburger-line {
@@ -494,7 +494,7 @@ export default function Header({ currentPage }) {
         }
 
         .daltech-drawer-link:hover {
-          color: var(--corporate-blue);
+          color: var(--corporate-green);
         }
 
         .daltech-drawer-dropdown {
@@ -526,8 +526,8 @@ export default function Header({ currentPage }) {
         }
 
         .daltech-drawer-sublink:hover {
-          color: var(--corporate-blue);
-          background-color: rgba(80, 121, 247, 0.06);
+          color: var(--corporate-green);
+          background-color: rgba(16, 185, 129, 0.06);
           padding-left: 16px;
         }
 
@@ -689,7 +689,7 @@ export default function Header({ currentPage }) {
                         style={{
                           transform: activeDropdown === idx ? 'rotate(180deg)' : 'rotate(0deg)',
                           transition: 'transform 0.25s ease',
-                          color: 'var(--corporate-blue)'
+                          color: 'var(--corporate-green)'
                         }}
                       >
                         <path d="M1 1L5 5L9 1" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none" />

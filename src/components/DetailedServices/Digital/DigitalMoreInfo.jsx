@@ -101,7 +101,7 @@ export default function DigitalMoreInfo() {
         }
 
         .rdmi-acc-item.open .rdmi-acc-trigger {
-          background: #083878;
+          background: #16a34a;
           color: #ffffff;
         }
 

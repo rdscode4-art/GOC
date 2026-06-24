@@ -78,12 +78,12 @@ export default function RefreshFeatures() {
         .rrf-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 60px; }
         .rrf-card { display: flex; align-items: flex-start; gap: 20px; }
         .rrf-icon-wrap {
-          width: 58px; height: 58px; background: #1E7D32;
+          width: 58px; height: 58px; background: #16a34a;
           border-radius: 14px 14px 14px 0;
           display: flex; align-items: center; justify-content: center;
           color: #ffffff; flex-shrink: 0; transition: all 0.3s ease;
         }
-        .rrf-card:hover .rrf-icon-wrap { background: #145c24; transform: scale(1.05); }
+        .rrf-card:hover .rrf-icon-wrap { background: #16a34a; transform: scale(1.05); }
         .rrf-icon-wrap svg { width: 26px; height: 26px; }
         .rrf-content { display: flex; flex-direction: column; gap: 6px; }
         .rrf-title { font-size: 18px; font-weight: 800; color: #0f172a; margin: 0; }

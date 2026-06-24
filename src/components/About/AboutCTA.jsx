@@ -8,7 +8,7 @@ export default function AboutCTA() {
         .about-cta-section {
           position: relative;
           background-image: 
-            linear-gradient(rgba(80, 121, 247, 0.92), rgba(80, 121, 247, 0.92)), 
+            linear-gradient(rgba(16, 185, 129, 0.92), rgba(16, 185, 129, 0.92)), 
             url(${bgImage});
           background-size: cover;
           background-position: center;
@@ -66,7 +66,7 @@ export default function AboutCTA() {
 
         .about-cta-btn:hover {
           background-color: #ffffff; /* Fills white on hover for premium contrast */
-          color: #5079F7; /* Changes text to theme corporate blue */
+          color: #16a34a; /* Changes text to theme corporate green */
           border-color: #ffffff;
           transform: translateY(-4px);
           box-shadow: 0 12px 30px rgba(255, 255, 255, 0.25);

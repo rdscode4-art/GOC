@@ -64,7 +64,7 @@ export default function LaundaryFeatures() {
         .rlf-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 60px; }
         .rlf-card { display: flex; align-items: flex-start; gap: 20px; }
         .rlf-icon-wrap {
-          width: 58px; height: 58px; background: #0F172B;
+          width: 58px; height: 58px; background: #16a34a;
           border-radius: 14px 14px 14px 0;
           display: flex; align-items: center; justify-content: center;
           color: #ffffff; flex-shrink: 0; transition: all 0.3s ease;

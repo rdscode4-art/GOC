@@ -56,11 +56,11 @@ export default function AboutSkills() {
           align-items: flex-start;
         }
 
-        /* Subtitle with vertical blue bracket bar on left exactly like mockup */
+        /* Subtitle with vertical green bracket bar on left exactly like mockup */
         .about-skills-subtitle {
           font-size: 15px;
           font-weight: 700;
-          color: #5079F7; /* Accent corporate blue */
+          color: #16a34a; /* Accent corporate green */
           text-transform: uppercase;
           letter-spacing: 1px;
           display: flex;
@@ -74,7 +74,7 @@ export default function AboutSkills() {
           display: inline-block;
           width: 3.5px;
           height: 18px;
-          background-color: #5079F7;
+          background-color: #16a34a;
           border-radius: 2px;
         }
 
@@ -139,7 +139,7 @@ export default function AboutSkills() {
         /* Progress Bar Fill */
         .about-skill-fill {
           height: 100%;
-          background-color: #5079F7; /* Accent corporate blue fill */
+          background-color: #16a34a; /* Accent corporate green fill */
           border-radius: 4px;
           transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
         }
@@ -152,14 +152,14 @@ export default function AboutSkills() {
           justify-content: center;
         }
 
-        /* Top-Left spinning dashed blue accent outline ring */
+        /* Top-Left spinning dashed green accent outline ring */
         .skills-blob-accent-tl {
           position: absolute;
           top: -20px;
           left: 10px;
           width: 130px;
           height: 130px;
-          border: 2px dashed rgba(80, 121, 247, 0.65);
+          border: 2px dashed rgba(16, 185, 129, 0.65);
           border-radius: 50%;
           z-index: 1;
           pointer-events: none;
@@ -178,7 +178,7 @@ export default function AboutSkills() {
           right: 15px;
           width: 320px;
           height: 320px;
-          background-color: rgba(80, 121, 247, 0.05);
+          background-color: rgba(16, 185, 129, 0.05);
           border-radius: 40% 60% 70% 30% / 50% 60% 30% 60%;
           z-index: 1;
           filter: blur(10px);
@@ -206,7 +206,7 @@ export default function AboutSkills() {
 
         .skills-blob-image-container:hover {
           transform: translateY(-6px);
-          box-shadow: 0 25px 50px rgba(80, 121, 247, 0.22);
+          box-shadow: 0 25px 50px rgba(16, 185, 129, 0.22);
         }
 
         .skills-blob-image-container:hover .skills-blob-image {
@@ -271,7 +271,7 @@ export default function AboutSkills() {
 
           {/* Styled Blob Media Column */}
           <div className="about-skills-media reveal-right">
-            {/* Top-Left Blue Wave Badge */}
+            {/* Top-Left green Wave Badge */}
             <div className="skills-blob-accent-tl"></div>
             {/* Bottom-Right Glow Blob */}
             <div className="skills-blob-accent-br"></div>

@@ -33,7 +33,7 @@ export default function ComingSoon() {
         .daltech-coming-soon-subtitle {
           font-size: 15px;
           font-weight: 700;
-          color: #5079F7;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 2px;
           display: flex;
@@ -44,7 +44,7 @@ export default function ComingSoon() {
         }
 
         .daltech-coming-soon-subtitle-bracket {
-          color: #5079F7;
+          color: #16a34a;
           font-weight: 800;
           font-size: 16px;
         }
@@ -82,7 +82,7 @@ export default function ComingSoon() {
           transform: translate(-50%, -50%);
           width: 500px;
           height: 500px;
-          background: radial-gradient(circle, rgba(80, 121, 247, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
+          background: radial-gradient(circle, rgba(16, 185, 129, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
           pointer-events: none;
           z-index: 1;
         }
@@ -126,8 +126,8 @@ export default function ComingSoon() {
 
         .daltech-coming-soon-card:hover {
           transform: translateY(-8px);
-          border-color: #5079F7;
-          box-shadow: 0 20px 40px rgba(80, 121, 247, 0.1);
+          border-color: #16a34a;
+          box-shadow: 0 20px 40px rgba(16, 185, 129, 0.1);
         }
 
         /* Avatar Container with Blur */
@@ -138,7 +138,7 @@ export default function ComingSoon() {
           margin: 0 auto 25px;
           border-radius: 50%;
           padding: 4px;
-          background: linear-gradient(135deg, #5079F7, #93c5fd);
+          background: linear-gradient(135deg, #16a34a, #86efac);
         }
 
         .daltech-coming-soon-avatar {
@@ -168,7 +168,7 @@ export default function ComingSoon() {
           bottom: -5px;
           left: 50%;
           transform: translateX(-50%);
-          background-color: #5079F7;
+          background-color: #16a34a;
           color: #ffffff;
           font-size: 11px;
           font-weight: 700;
@@ -176,7 +176,7 @@ export default function ComingSoon() {
           letter-spacing: 1px;
           padding: 4px 12px;
           border-radius: 20px;
-          box-shadow: 0 4px 10px rgba(80, 121, 247, 0.3);
+          box-shadow: 0 4px 10px rgba(16, 185, 129, 0.3);
           white-space: nowrap;
         }
 
@@ -191,7 +191,7 @@ export default function ComingSoon() {
         .daltech-coming-soon-role {
           font-size: 14px;
           font-weight: 600;
-          color: #5079F7;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 0.5px;
           margin-bottom: 20px;
@@ -233,7 +233,7 @@ export default function ComingSoon() {
         .daltech-coming-soon-status-dot {
           width: 10px;
           height: 10px;
-          background-color: #10b981;
+          background-color: #16a34a;
           border-radius: 50%;
           position: relative;
         }
@@ -245,7 +245,7 @@ export default function ComingSoon() {
           left: 0;
           width: 100%;
           height: 100%;
-          background-color: #10b981;
+          background-color: #16a34a;
           border-radius: 50%;
           animation: pulse-dot 1.8s infinite ease-in-out;
         }

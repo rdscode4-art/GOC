@@ -1,64 +1,84 @@
 import React from 'react';
 
-const services = [
+const fallbackServices = [
   {
-    title: 'Fresh Vegetables',
-    badge: 'Farm Fresh',
-    image: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80',
-    price: 'Market Price',
-    desc: 'Daily harvested organic green vegetables, roots, and essential cooking veggies delivered straight from local farms to your kitchen.',
-    features: ['100% Organic', 'Daily Harvest', 'Zero Pesticides', 'Hand Picked']
+    title: 'Farm Fresh Vegetables',
+    badge: 'Bestseller',
+    image: 'https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?auto=format&fit=crop&w=800&q=80',
+    price: 'Market Rates',
+    desc: 'Daily harvested, pesticide-free vegetables delivered straight from local farms to your kitchen. Retaining maximum nutrition and crunch.',
+    features: ['Sourced Daily', 'Zero Pesticides', 'Hand Picked', 'Eco Packaging']
+  },
+  {
+    title: 'Exotic Mushrooms',
+    badge: 'Premium',
+    image: 'https://images.unsplash.com/photo-1606859345261-26780c10cc59?auto=format&fit=crop&w=800&q=80',
+    price: 'From ₹150/box',
+    desc: 'Our specialty! Freshly cultivated oyster, button, and shiitake mushrooms. Rich in protein, organically grown in controlled environments.',
+    features: ['Protein Rich', 'Organically Grown', 'Specialty Packs', 'Recipe Guide Included']
   },
   {
     title: 'Seasonal Fruits',
-    badge: 'Premium',
+    badge: 'Fresh Picks',
     image: 'https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=800&q=80',
-    price: 'Market Price',
-    desc: 'A rich assortment of seasonal and exotic fruits like apples, berries, and pomegranates sourced directly from certified orchards.',
-    features: ['Wax Free', 'Rich in Vitamins', 'Sweet & Juicy', 'Imported & Local']
+    price: 'Varies',
+    desc: 'Sweet, juicy, and naturally ripened seasonal fruits. From daily apples and bananas to exotic berries and avocados.',
+    features: ['Naturally Ripened', 'No Carbide', 'Sweetness Guaranteed', 'Fruit Baskets']
   },
   {
-    title: 'Specialty Mushrooms',
-    badge: 'Exotic Fungi',
-    image: 'https://images.unsplash.com/photo-1596489370217-1f48740d517c?auto=format&fit=crop&w=800&q=80',
-    price: '₹120/pack',
-    desc: 'Delicate Button, Oyster, Shiitake, and Milky mushrooms grown organically in hygienic climate-controlled environments.',
-    features: ['High Protein', 'Chemical Free', 'Umami Rich', 'Fresh Daily']
+    title: 'Organic Groceries',
+    badge: 'Pantry Staples',
+    image: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80',
+    price: 'Competitive',
+    desc: 'Complete your pantry with our range of unpolished dals, cold-pressed oils, and organic spices sourced directly from mills.',
+    features: ['Unpolished Pulses', 'Cold-Pressed Oils', 'Pure Spices', 'Bulk Orders']
   },
   {
-    title: 'Daily Groceries',
-    badge: 'Pantry',
-    image: 'https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=800&q=80',
-    price: 'As per Item',
-    desc: 'All your essential pantry staples, spices, rice, pulses, and cooking oils delivered to your door with blazing fast delivery.',
-    features: ['Top Brands', 'Fast Delivery', 'Quality Assured', 'Bulk Discounts']
+    title: 'Daily Dairy & Eggs',
+    badge: 'Essentials',
+    image: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80',
+    price: 'Daily Subscription',
+    desc: 'Start your morning right with farm-fresh A2 milk, artisan paneer, and free-range organic eggs delivered before 7 AM.',
+    features: ['A2 Milk', 'Free-Range Eggs', 'Morning Delivery', 'Subscription Model']
   },
   {
-    title: 'Dairy & Bakery',
-    badge: 'Morning Essentials',
-    image: 'https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=800&q=80',
-    price: 'As per Item',
-    desc: 'Freshly baked breads, artisanal cakes, pure milk, paneer, and eggs to start your morning right.',
-    features: ['Freshly Baked', 'Pure Dairy', 'Cage-Free Eggs', 'Morning Slot']
-  },
-  {
-    title: 'Farm to Table Bundles',
-    badge: 'Combos',
-    image: 'https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80',
-    price: '₹499/basket',
-    desc: 'Curated weekly baskets of assorted vegetables, fruits, and greens tailored to a healthy family diet.',
-    features: ['Weekly Subscriptions', 'Assorted Mix', 'Dietary Focus', 'Free Delivery']
+    title: 'Healthy Snack Boxes',
+    badge: 'Corporate',
+    image: 'https://images.unsplash.com/photo-1596450514735-111a2fe02935?auto=format&fit=crop&w=800&q=80',
+    price: 'From ₹499/week',
+    desc: 'Curated boxes of fresh cut fruits, dry fruits, and roasted seeds. Perfect for office snacking or healthy diet plans.',
+    features: ['Cut Fruits', 'Dietician Approved', 'Weekly Subs', 'Zero Preservatives']
   }
 ];
 
 export default function ServiceRefresh() {
+  const [services, setServices] = React.useState(fallbackServices);
+  const [headerData, setHeaderData] = React.useState({
+    title: 'Fresh Organic Produce Delivered',
+    subtitle: 'RiDeal Refresh',
+    desc: 'From farm-fresh vegetables and exotic mushrooms to daily dairy essentials, get nature’s best delivered safely to your doorstep.'
+  });
+
+  React.useEffect(() => {
+    fetch('http://localhost:5000/api/content')
+      .then(res => res.json())
+      .then(data => {
+        const block = data.find(c => c.sectionId === 'service-refresh');
+        if (block && block.data) {
+          if (block.data.items) setServices(block.data.items);
+          if (block.data.header) setHeaderData(block.data.header);
+        }
+      })
+      .catch(err => console.error(err));
+  }, []);
+
   return (
     <>
       <style>{`
         /* Hero */
         .svc-hero-section { background-color: #050505; padding: 120px 40px 70px; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.1); font-family: 'Outfit', sans-serif; }
         .svc-hero-inner { max-width: 1300px; margin: 0 auto; position: relative; z-index: 2; }
-        .svc-hero-subt { font-size: 14px; font-weight: 700; color: #10B981; text-transform: uppercase; letter-spacing: 1.5px; display: block; margin-bottom: 14px; }
+        .svc-hero-subt { font-size: 14px; font-weight: 700; color: #16a34a; text-transform: uppercase; letter-spacing: 1.5px; display: block; margin-bottom: 14px; }
         .svc-hero-h1 { font-size: clamp(34px, 5vw, 54px); font-weight: 800; color: #ffffff; letter-spacing: -1.5px; line-height: 1.1; margin: 0 0 20px; }
         .svc-hero-desc { color: #94a3b8; max-width: 600px; margin: 0 auto 30px; font-size: 16px; line-height: 1.6; }
         
@@ -105,7 +125,7 @@ export default function ServiceRefresh() {
           font-weight: 700; 
           background: rgba(15,23,42,0.85); 
           backdrop-filter: blur(8px);
-          color: #10B981; 
+          color: #16a34a; 
           padding: 6px 14px; 
           border-radius: 6px; 
           text-transform: uppercase;
@@ -133,10 +153,10 @@ export default function ServiceRefresh() {
           padding-top: 20px;
           margin-top: auto;
         }
-        .svc-card-price { font-size: 24px; font-weight: 800; color: #10B981; }
+        .svc-card-price { font-size: 24px; font-weight: 800; color: #16a34a; }
         .svc-card-btn { 
           background: rgba(16, 185, 129, 0.1); 
-          color: #10B981; 
+          color: #16a34a; 
           font-size: 14px; 
           font-weight: 700; 
           padding: 10px 18px; 
@@ -145,7 +165,7 @@ export default function ServiceRefresh() {
           transition: all 0.3s ease; 
           border: 1px solid rgba(16, 185, 129, 0.2);
         }
-        .svc-card-btn:hover { background: #10B981; color: #ffffff; }
+        .svc-card-btn:hover { background: #16a34a; color: #ffffff; }
 
         @media(max-width:1024px){ .svc-grid{ grid-template-columns: repeat(2,1fr); } }
         @media(max-width:768px){ 
@@ -158,9 +178,9 @@ export default function ServiceRefresh() {
       {/* Hero */}
       <section className="svc-hero-section">
         <div className="svc-hero-inner">
-          <span className="svc-hero-subt">RiFresh Odisha</span>
-          <h1 className="svc-hero-h1">Farm-Fresh Delivery</h1>
-          <p className="svc-hero-desc">From daily groceries to specialty organic mushrooms, we deliver high-quality fresh produce right to your doorstep.</p>
+          <span className="svc-hero-subt">{headerData.subtitle}</span>
+          <h1 className="svc-hero-h1">{headerData.title}</h1>
+          <p className="svc-hero-desc">{headerData.desc}</p>
         </div>
       </section>
 

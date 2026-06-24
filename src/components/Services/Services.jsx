@@ -4,60 +4,84 @@ import WhyChooseUsMirrored from './WhyChooseUsMirrored.jsx';
 import WorkProcess from './WorkProcess.jsx';
 
 export default function Services() {
-  const serviceItems = [
+  const fallbackServiceItems = [
     {
       title: 'Digital Seva',
       subtitle: 'DIGITAL MARKETING',
-      icon: (
+      iconKey: 'digital'
+    },
+    {
+      title: 'Mobility',
+      subtitle: 'RIDE BOOKING',
+      iconKey: 'mobility'
+    },
+    {
+      title: 'Laundry India',
+      subtitle: 'LAUNDRY & DRY-CLEAN',
+      iconKey: 'laundry'
+    },
+    {
+      title: 'RiFresh India',
+      subtitle: 'ORGANIC & FRESH',
+      iconKey: 'refresh'
+    },
+    {
+      title: 'RiDeal Enterprise',
+      subtitle: 'CORPORATE BRAND',
+      iconKey: 'enterprise'
+    }
+  ];
+
+  const [serviceItems, setServiceItems] = React.useState(fallbackServiceItems);
+
+  React.useEffect(() => {
+    fetch('http://localhost:5000/api/content')
+      .then(res => res.json())
+      .then(data => {
+        const block = data.find(c => c.sectionId === 'services-grid');
+        if (block && block.data && block.data.items) {
+          setServiceItems(block.data.items);
+        }
+      })
+      .catch(err => console.error(err));
+  }, []);
+
+  const renderIcon = (iconKey) => {
+    switch(iconKey) {
+      case 'digital': return (
         <svg viewBox="0 0 24 24" className="daltech-service-svg" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M21.2 15c.9-1 1.8-2.6 1.8-4.5C23 6 18.5 2 13 2S3 6 3 10.5c0 1.9.9 3.5 1.8 4.5" />
           <path d="M12 13V22" />
           <path d="M8 18h8" />
         </svg>
-      )
-    },
-    {
-      title: 'Mobility',
-      subtitle: 'RIDE BOOKING',
-      icon: (
+      );
+      case 'mobility': return (
         <svg viewBox="0 0 24 24" className="daltech-service-svg" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <rect x="1" y="3" width="22" height="13" rx="2" ry="2" />
           <line x1="8" y1="21" x2="16" y2="21" />
           <line x1="12" y1="16" x2="12" y2="21" />
         </svg>
-      )
-    },
-    {
-      title: 'Laundry India',
-      subtitle: 'LAUNDRY & DRY-CLEAN',
-      icon: (
+      );
+      case 'laundry': return (
         <svg viewBox="0 0 24 24" className="daltech-service-svg" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="12" cy="12" r="10" />
           <circle cx="12" cy="12" r="6" />
           <ellipse cx="12" cy="12" rx="3" ry="3" />
         </svg>
-      )
-    },
-    {
-      title: 'RiFresh India',
-      subtitle: 'ORGANIC & FRESH',
-      icon: (
+      );
+      case 'refresh': return (
         <svg viewBox="0 0 24 24" className="daltech-service-svg" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 2 .5 8.7a7 7 0 0 1-8.5 9.3z" />
           <path d="M9 22l3-6" />
         </svg>
-      )
-    },
-    {
-      title: 'RiDeal Enterprise',
-      subtitle: 'CORPORATE BRAND',
-      icon: (
+      );
+      default: return (
         <svg viewBox="0 0 24 24" className="daltech-service-svg" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M3 21h18M9 21V9a3 3 0 0 1 6 0v12" />
         </svg>
-      )
+      );
     }
-  ];
+  };
 
   return (
     <>
@@ -93,7 +117,7 @@ export default function Services() {
         .daltech-services-subtitle {
           font-size: 14px;
           font-weight: 700;
-          color: #5079F7; /* Theme blue */
+          color: #16a34a; /* Theme green */
           text-transform: uppercase;
           letter-spacing: 1.5px;
           margin-bottom: 12px;
@@ -146,13 +170,13 @@ export default function Services() {
         .daltech-service-icon-bg {
           width: 80px;
           height: 80px;
-          background-color: rgba(80, 121, 247, 0.08); /* Faint blue circle background */
+          background-color: rgba(16, 185, 129, 0.08); /* Faint green circle background */
           border-radius: 50%;
           display: flex;
           align-items: center;
           justify-content: center;
           margin-bottom: 30px;
-          color: #5079F7; /* Corporate theme blue icon stroke */
+          color: #16a34a; /* Corporate theme green icon stroke */
           transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
         }
 
@@ -201,10 +225,10 @@ export default function Services() {
 
         /* Mouse Hover Transitions */
         .daltech-service-card:hover {
-          background-color: #5079F7; /* Corporate theme blue */
-          border-color: #5079F7;
+          background-color: #16a34a; /* Corporate theme green */
+          border-color: #16a34a;
           transform: translateY(-8px);
-          box-shadow: 0 15px 35px rgba(80, 121, 247, 0.08); /* Soft blue shadow for matte look */
+          box-shadow: 0 15px 35px rgba(16, 185, 129, 0.08); /* Soft green shadow for matte look */
         }
 
         .daltech-service-card:hover .daltech-service-icon-bg {
@@ -221,8 +245,8 @@ export default function Services() {
         }
 
         .daltech-service-card:hover .daltech-card-bottom-accent {
-          background-color: #5079F7; /* Matte blue square accent fades in */
-          box-shadow: 0 0 8px rgba(80, 121, 247, 0.4);
+          background-color: #16a34a; /* Matte green square accent fades in */
+          box-shadow: 0 0 8px rgba(16, 185, 129, 0.4);
         }
 
         /* Responsive Layout Grid Settings */
@@ -301,7 +325,7 @@ export default function Services() {
         .daltech-whychoose-subtitle {
           font-size: 14px;
           font-weight: 700;
-          color: #5079F7;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 1.5px;
           display: flex;
@@ -315,7 +339,7 @@ export default function Services() {
           display: inline-block;
           width: 40px;
           height: 2px;
-          background-color: #5079F7;
+          background-color: #16a34a;
         }
 
         .daltech-whychoose-title {
@@ -352,13 +376,13 @@ export default function Services() {
          .daltech-whychoose-icon-wrapper {
           width: 54px;
           height: 54px;
-          background-color: #5079F7;
+          background-color: #16a34a;
           border-radius: 50%;
           display: flex;
           align-items: center;
           justify-content: center;
           color: #ffffff;
-          box-shadow: 0 6px 16px rgba(80, 121, 247, 0.08);
+          box-shadow: 0 6px 16px rgba(16, 185, 129, 0.08);
           position: relative;
           flex-shrink: 0;
           transition: all 0.3s ease;
@@ -372,7 +396,7 @@ export default function Services() {
           right: -2px;
           width: 16px;
           height: 16px;
-          background-color: #5079F7;
+          background-color: #16a34a;
           border-radius: 50% 50% 50% 0;
           transform: rotate(45deg);
         }
@@ -430,14 +454,14 @@ export default function Services() {
           justify-content: center;
         }
 
-        /* Blue highlight boundary/outline */
+        /* green highlight boundary/outline */
         .whychoose-border-outline {
           position: absolute;
           top: -12px;
           left: -12px;
           width: calc(100% + 24px);
           height: calc(100% + 24px);
-          border: 3px solid #5079F7;
+          border: 3px solid #16a34a;
           border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
           pointer-events: none;
           z-index: 1;
@@ -582,7 +606,7 @@ export default function Services() {
 
               {/* Icon with faint circular background */}
               <div className="daltech-service-icon-bg">
-                {item.icon}
+                {renderIcon(item.iconKey)}
               </div>
 
               {/* Headings */}
@@ -648,7 +672,7 @@ export default function Services() {
           {/* Right Side Graphics Layout */}
           <div className="daltech-whychoose-right reveal-right">
             <div className="daltech-whychoose-graphics-container">
-              {/* Boundary blue rotating outline */}
+              {/* Boundary green rotating outline */}
               <div className="whychoose-border-outline"></div>
 
               {/* Main Teardrop image */}
@@ -663,11 +687,11 @@ export default function Services() {
 
               {/* Floating accent liquid blobs */}
               <svg className="whychoose-accent-blob accent-blob-bottom-right" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 0 C75 0 90 25 90 55 C90 85 65 100 35 100 C5 100 0 80 0 55 C0 25 25 0 50 0 Z" fill="#5079F7" />
+                <path d="M50 0 C75 0 90 25 90 55 C90 85 65 100 35 100 C5 100 0 80 0 55 C0 25 25 0 50 0 Z" fill="#16a34a" />
               </svg>
 
               <svg className="whychoose-accent-blob accent-blob-circle-bottom" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 10 C20 30 0 60 0 80 C0 95 15 100 35 100 C65 100 100 70 100 40 C100 10 70 0 50 10 Z" fill="#5079F7" />
+                <path d="M50 10 C20 30 0 60 0 80 C0 95 15 100 35 100 C65 100 100 70 100 40 C100 10 70 0 50 10 Z" fill="#16a34a" />
               </svg>
             </div>
           </div>

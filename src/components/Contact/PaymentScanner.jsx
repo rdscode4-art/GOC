@@ -14,7 +14,7 @@ export default function PaymentScanner() {
     <>
       <style>{`
         .payment-banner-card {
-          background-color: #5079F7;
+          background-color: #16a34a;
           border-radius: 16px;
           padding: 20px 24px;
           display: flex;
@@ -23,13 +23,13 @@ export default function PaymentScanner() {
           width: 100%;
           margin-top: 30px;
           cursor: pointer;
-          box-shadow: 0 10px 25px rgba(80, 121, 247, 0.15);
+          box-shadow: 0 10px 25px rgba(16, 185, 129, 0.15);
           transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
 
         .payment-banner-card:hover {
           transform: translateY(-4px);
-          box-shadow: 0 15px 35px rgba(80, 121, 247, 0.25);
+          box-shadow: 0 15px 35px rgba(16, 185, 129, 0.25);
         }
 
         .payment-banner-icon-bg {

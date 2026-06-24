@@ -1,5 +1,4 @@
 import React from 'react';
-import techCollaborationImg from '../../assets/tech_collaboration.png';
 
 export default function WhyChooseUsMirrored() {
   return (
@@ -46,14 +45,14 @@ export default function WhyChooseUsMirrored() {
           justify-content: center;
         }
 
-        /* Blue rotating outline */
+        /* green rotating outline */
         .mirrored-border-outline {
           position: absolute;
           top: -12px;
           left: -12px;
           width: calc(100% + 24px);
           height: calc(100% + 24px);
-          border: 3px solid #5079F7;
+          border: 3px solid #16a34a;
           border-radius: 70% 30% 30% 70% / 30% 70% 70% 30%; /* Mirrored teardrop shape */
           pointer-events: none;
           z-index: 1;
@@ -104,7 +103,7 @@ export default function WhyChooseUsMirrored() {
         .mirrored-accent-blob {
           position: absolute;
           z-index: 4;
-          filter: drop-shadow(0 6px 12px rgba(80, 121, 247, 0.25));
+          filter: drop-shadow(0 6px 12px rgba(16, 185, 129, 0.25));
           pointer-events: none;
         }
 
@@ -133,7 +132,7 @@ export default function WhyChooseUsMirrored() {
         .daltech-mirrored-subtitle {
           font-size: 14px;
           font-weight: 700;
-          color: #5079F7;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 1.5px;
           display: flex;
@@ -147,7 +146,7 @@ export default function WhyChooseUsMirrored() {
           display: inline-block;
           width: 40px;
           height: 2px;
-          background-color: #5079F7;
+          background-color: #16a34a;
         }
 
         .daltech-mirrored-title {
@@ -184,13 +183,13 @@ export default function WhyChooseUsMirrored() {
         .daltech-mirrored-icon-wrapper {
           width: 54px;
           height: 54px;
-          background-color: #5079F7;
+          background-color: #16a34a;
           border-radius: 50%;
           display: flex;
           align-items: center;
           justify-content: center;
           color: #ffffff;
-          box-shadow: 0 6px 16px rgba(80, 121, 247, 0.08);
+          box-shadow: 0 6px 16px rgba(16, 185, 129, 0.08);
           position: relative;
           flex-shrink: 0;
           transition: all 0.3s ease;
@@ -204,7 +203,7 @@ export default function WhyChooseUsMirrored() {
           right: -2px;
           width: 16px;
           height: 16px;
-          background-color: #5079F7;
+          background-color: #16a34a;
           border-radius: 50% 50% 50% 0;
           transform: rotate(45deg);
         }
@@ -305,26 +304,26 @@ export default function WhyChooseUsMirrored() {
           {/* Left Side Graphics Layout */}
           <div className="daltech-mirrored-left">
             <div className="daltech-mirrored-graphics-container">
-              {/* Boundary blue rotating outline */}
+              {/* Boundary green rotating outline */}
               <div className="mirrored-border-outline"></div>
 
               {/* Main Teardrop image */}
               <div className="mirrored-image-main-wrapper">
-                <img src={techCollaborationImg} alt="Diverse technology team collaboration" className="mirrored-image-main" />
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Diverse technology team collaboration" className="mirrored-image-main" />
               </div>
 
               {/* Zoomed overlapping circular frame */}
               <div className="mirrored-image-circle-wrapper">
-                <img src={techCollaborationImg} alt="Diverse technology team close-up" className="mirrored-image-circle-zoom" />
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80" alt="Diverse technology team close-up" className="mirrored-image-circle-zoom" />
               </div>
 
               {/* Floating accent liquid blobs */}
               <svg className="mirrored-accent-blob mirrored-blob-bottom-left" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 0 C75 0 90 25 90 55 C90 85 65 100 35 100 C5 100 0 80 0 55 C0 25 25 0 50 0 Z" fill="#5079F7" />
+                <path d="M50 0 C75 0 90 25 90 55 C90 85 65 100 35 100 C5 100 0 80 0 55 C0 25 25 0 50 0 Z" fill="#16a34a" />
               </svg>
 
               <svg className="mirrored-accent-blob mirrored-blob-circle-bottom-right" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 10 C20 30 0 60 0 80 C0 95 15 100 35 100 C65 100 100 70 100 40 C100 10 70 0 50 10 Z" fill="#5079F7" />
+                <path d="M50 10 C20 30 0 60 0 80 C0 95 15 100 35 100 C65 100 100 70 100 40 C100 10 70 0 50 10 Z" fill="#16a34a" />
               </svg>
             </div>
           </div>

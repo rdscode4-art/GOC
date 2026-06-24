@@ -57,7 +57,7 @@ export default function MobilityMoreInfo() {
           cursor: pointer; font-family: 'Outfit', sans-serif; font-size: 16px;
           font-weight: 700; text-align: left; transition: all 0.3s ease; gap: 12px;
         }
-        .rmmi-acc-item.open .rmmi-acc-trigger { background: #4CAF50; color: #ffffff; }
+        .rmmi-acc-item.open .rmmi-acc-trigger { background: #16a34a; color: #ffffff; }
         .rmmi-acc-item:not(.open) .rmmi-acc-trigger { color: #0f172a; background: #f8fafc; }
         .rmmi-acc-item:not(.open) .rmmi-acc-trigger:hover { background: #f1f5f9; }
         .rmmi-acc-icon {

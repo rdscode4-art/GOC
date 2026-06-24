@@ -33,18 +33,18 @@ const getIcon = (iconKey) => {
       return (
         <svg viewBox="0 0 100 100" className="cert-svg">
           <defs>
-            <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#1e3a8a" />
-              <stop offset="100%" stopColor="#3b82f6" />
+            <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#065f46" />
+              <stop offset="100%" stopColor="#16a34a" />
             </linearGradient>
           </defs>
-          <circle cx="50" cy="50" r="45" fill="none" stroke="url(#blueGrad)" strokeWidth="3" />
+          <circle cx="50" cy="50" r="45" fill="none" stroke="url(#greenGrad)" strokeWidth="3" />
           <circle cx="50" cy="50" r="36" fill="none" stroke="#e2e8f0" strokeWidth="1" strokeDasharray="4,4" />
-          <circle cx="50" cy="50" r="28" fill="url(#blueGrad)" opacity="0.15" />
-          <path d="M38 35 H62 V58 L50 68 L38 58 Z" fill="url(#blueGrad)" />
+          <circle cx="50" cy="50" r="28" fill="url(#greenGrad)" opacity="0.15" />
+          <path d="M38 35 H62 V58 L50 68 L38 58 Z" fill="url(#greenGrad)" />
           <text x="50" y="52" textAnchor="middle" fontSize="10" fill="#ffffff" fontWeight="900">GST</text>
           <path d="M46 59 L49 61 L54 56" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          <text x="50" y="80" textAnchor="middle" fontSize="6.5" fill="#1e3a8a" fontWeight="800" letterSpacing="0.5">GST REGISTRATION</text>
+          <text x="50" y="80" textAnchor="middle" fontSize="6.5" fill="#065f46" fontWeight="800" letterSpacing="0.5">GST REGISTRATION</text>
         </svg>
       );
     case 'coi':
@@ -53,7 +53,7 @@ const getIcon = (iconKey) => {
           <defs>
             <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
               <stop offset="0%" stopColor="#059669" />
-              <stop offset="100%" stopColor="#10b981" />
+              <stop offset="100%" stopColor="#16a34a" />
             </linearGradient>
           </defs>
           <circle cx="50" cy="50" r="45" fill="none" stroke="url(#greenGrad)" strokeWidth="3" />
@@ -88,8 +88,8 @@ const getIcon = (iconKey) => {
     default:
       return (
         <svg viewBox="0 0 100 100" className="cert-svg">
-          <circle cx="50" cy="50" r="45" fill="none" stroke="#5079F7" strokeWidth="3" />
-          <text x="50" y="55" textAnchor="middle" fontSize="8" fill="#5079F7" fontWeight="800">CERTIFICATE</text>
+          <circle cx="50" cy="50" r="45" fill="none" stroke="#16a34a" strokeWidth="3" />
+          <text x="50" y="55" textAnchor="middle" fontSize="8" fill="#16a34a" fontWeight="800">CERTIFICATE</text>
         </svg>
       );
   }
@@ -126,7 +126,7 @@ export default function AboutCertificates() {
       authority: 'DPIIT, Ministry of Commerce & Industry, Govt of India',
       regNo: 'DIPP219837',
       date: 'Issued: 04-09-2025',
-      scope: 'This is to certify that RIDEAL MOBILITY DRIVE PRIVATE LIMITED, incorporated on 04-08-2025, is officially recognized as a startup by the Department for Promotion of Industry and Internal Trade (DPIIT). The startup is working in the "Enterprise Software" Industry and "Enterprise Mobility" sector.',
+      scope: 'This is to certify that RIDEAL MOBILITY DRIVE PRIVATE LIMITED is officially recognized as a startup by the Department for Promotion of Industry and Internal Trade (DPIIT). The startup is working in the "Enterprise Software" Industry and "Enterprise Mobility" sector.',
       status: 'ACTIVE & VERIFIED',
       badgeColor: '#ff9933',
       hasPreview: true,
@@ -140,9 +140,9 @@ export default function AboutCertificates() {
       authority: 'Department of Revenue, Ministry of Finance, Govt of India',
       regNo: '21AAOCR8833M1ZT',
       date: 'Issued: 24/10/2025',
-      scope: 'Officially registered under Form GST REG-06 for RIDEAL MOBILITY DRIVE PRIVATE LIMITED as a Private Limited Company. The registration is active and certified under the Keonjhar Division, Baripada, Odisha, valid from 24/10/2025.',
+      scope: 'Officially registered under Form GST REG-06 for RIDEAL MOBILITY DRIVE PRIVATE LIMITED as a Private Limited Company. The registration is active and certified under the Keonjhar Division, Baripada, Odisha.',
       status: 'ACTIVE REGISTRATION',
-      badgeColor: '#1e3a8a',
+      badgeColor: '#065f46',
       hasPreview: true,
       previewImg: 'gst',
       aspectRatio: '1080 / 1519',
@@ -156,7 +156,7 @@ export default function AboutCertificates() {
       date: 'Issued: 04-08-2025',
       scope: 'Officially registered under the Companies Act, 2013 as a Private Limited Company limited by shares. Registered under Central Registration Centre (CRC), Manesar, and signed by Registrar Charan Singh.',
       status: 'VERIFIED INCORPORATION',
-      badgeColor: '#10b981',
+      badgeColor: '#16a34a',
       hasPreview: true,
       previewImg: 'coi',
       aspectRatio: '1079 / 1514',
@@ -226,7 +226,7 @@ export default function AboutCertificates() {
         .daltech-certs-subtitle {
           font-size: 15px;
           font-weight: 700;
-          color: #5079F7;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 2px;
           display: flex;
@@ -242,7 +242,7 @@ export default function AboutCertificates() {
           display: inline-block;
           width: 30px;
           height: 2px;
-          background-color: #5079F7;
+          background-color: #16a34a;
         }
 
         .daltech-certs-title {
@@ -299,12 +299,12 @@ export default function AboutCertificates() {
 
         .daltech-cert-card:hover {
           transform: translateY(-8px);
-          box-shadow: 0 20px 40px rgba(80, 121, 247, 0.08);
-          border-color: rgba(80, 121, 247, 0.3);
+          box-shadow: 0 20px 40px rgba(16, 185, 129, 0.08);
+          border-color: rgba(16, 185, 129, 0.3);
         }
 
         .daltech-cert-card:hover::before {
-          background-color: #5079F7;
+          background-color: #16a34a;
         }
 
         /* Badge graphic circle */
@@ -345,7 +345,7 @@ export default function AboutCertificates() {
         .cert-view-btn {
           font-size: 13px;
           font-weight: 700;
-          color: #5079F7;
+          color: #16a34a;
           display: flex;
           align-items: center;
           gap: 6px;
@@ -353,7 +353,7 @@ export default function AboutCertificates() {
         }
 
         .daltech-cert-card:hover .cert-view-btn {
-          color: #3861df;
+          color: #15803d;
         }
 
         .cert-view-btn svg {
@@ -515,10 +515,10 @@ export default function AboutCertificates() {
         .status-dot {
           width: 8px;
           height: 8px;
-          background-color: #10b981;
+          background-color: #16a34a;
           border-radius: 50%;
           display: inline-block;
-          box-shadow: 0 0 6px #10b981;
+          box-shadow: 0 0 6px #16a34a;
         }
 
         .cert-modal-scope-title {
@@ -557,8 +557,8 @@ export default function AboutCertificates() {
         }
 
         .cert-doc-frame:hover {
-          border-color: #5079F7;
-          box-shadow: 0 10px 25px rgba(80, 121, 247, 0.12);
+          border-color: #16a34a;
+          box-shadow: 0 10px 25px rgba(16, 185, 129, 0.12);
         }
 
         .cert-doc-img {
@@ -612,7 +612,7 @@ export default function AboutCertificates() {
         .verify-seal {
           font-size: 11px;
           font-weight: 700;
-          color: #10b981;
+          color: #16a34a;
           background-color: rgba(16, 185, 129, 0.08);
           padding: 6px 14px;
           border-radius: 20px;
@@ -834,12 +834,7 @@ export default function AboutCertificates() {
                         {selectedCert.status}
                       </div>
                     </div>
-                    <div>
-                      <span className="cert-meta-label">Issue Date</span>
-                      <span className="cert-meta-value" style={{ fontSize: '13px', fontWeight: '700' }}>
-                        {selectedCert.date}
-                      </span>
-                    </div>
+
                     <div>
                       <span className="cert-meta-label">Regulatory Body</span>
                       <span className="cert-meta-value" style={{ fontSize: '13px', fontWeight: '700', textTransform: 'uppercase' }}>
@@ -858,7 +853,7 @@ export default function AboutCertificates() {
                 {hasDocPreview && (
                   <div className="cert-modal-preview-col">
                     <h4 className="cert-modal-scope-title" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                      <svg viewBox="0 0 24 24" style={{ width: '16px', height: '16px', fill: 'none', stroke: '#5079F7', strokeWidth: 2 }}>
+                      <svg viewBox="0 0 24 24" style={{ width: '16px', height: '16px', fill: 'none', stroke: '#16a34a', strokeWidth: 2 }}>
                         <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
                       Official Digital Certificate:

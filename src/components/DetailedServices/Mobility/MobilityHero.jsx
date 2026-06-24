@@ -55,7 +55,7 @@ export default function MobilityHero() {
           position: absolute;
           left: 0; top: 0;
           width: 5px; height: 100%;
-          background-color: #178547;
+          background-color: #16a34a;
           z-index: 3;
         }
         .rmh-container {
@@ -69,7 +69,7 @@ export default function MobilityHero() {
         .rmh-subt {
           font-size: 13px;
           font-weight: 700;
-          color: #178547;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 3px;
           display: flex;
@@ -80,7 +80,7 @@ export default function MobilityHero() {
         .rmh-subt-line {
           display: inline-block;
           width: 30px; height: 2px;
-          background: #178547;
+          background: #16a34a;
           border-radius: 2px;
         }
         .rmh-title {
@@ -102,7 +102,7 @@ export default function MobilityHero() {
         .rmh-crumbs a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.25s; }
         .rmh-crumbs a:hover { color: #fff; }
         .rmh-sep { color: rgba(255,255,255,0.3); }
-        .rmh-active { color: #178547; font-weight: 700; }
+        .rmh-active { color: #16a34a; font-weight: 700; }
         @media(max-width:820px) {
           .rmh-section { height: 280px; }
           .rmh-container { padding: 0 20px; }

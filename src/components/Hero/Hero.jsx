@@ -95,14 +95,14 @@ export default function Hero() {
         .glow-1 {
           width: 600px;
           height: 600px;
-          background: #5079F7;
+          background: #16a34a;
           top: -10%;
           left: -10%;
         }
         .glow-2 {
           width: 500px;
           height: 500px;
-          background: #8B5CF6;
+          background: #F59E0B;
           bottom: -10%;
           right: 10%;
           animation-delay: -5s;
@@ -110,7 +110,7 @@ export default function Hero() {
         .glow-3 {
           width: 400px;
           height: 400px;
-          background: #06B6D4;
+          background: #D97706;
           top: 30%;
           right: -5%;
           animation-delay: -2s;
@@ -180,11 +180,11 @@ export default function Hero() {
           width: 6px;
           height: 6px;
           border-radius: 50%;
-          background: #06B6D4;
-          box-shadow: 0 0 10px #06B6D4;
+          background: #D97706;
+          box-shadow: 0 0 10px #D97706;
         }
-        .stat-dot.purple { background: #8B5CF6; box-shadow: 0 0 10px #8B5CF6; }
-        .stat-dot.blue { background: #5079F7; box-shadow: 0 0 10px #5079F7; }
+        .stat-dot.orange { background: #F59E0B; box-shadow: 0 0 10px #F59E0B; }
+        .stat-dot.green { background: #16a34a; box-shadow: 0 0 10px #16a34a; }
 
         .stat-divider {
           width: 1px;
@@ -202,11 +202,10 @@ export default function Hero() {
         }
 
         .premium-gradient-text {
-          background: linear-gradient(135deg, #5079F7 0%, #06B6D4 50%, #8B5CF6 100%);
+          background: linear-gradient(135deg, #16a34a 0%, #D97706 50%, #F59E0B 100%);
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;
           display: inline-block;
-          filter: drop-shadow(0 0 20px rgba(80, 121, 247, 0.3));
           position: relative;
         }
 
@@ -214,12 +213,12 @@ export default function Hero() {
           display: inline-block;
           width: 4px;
           height: 1.1em;
-          background-color: #5079F7;
+          background-color: #16a34a;
           vertical-align: middle;
           animation: blink 1s step-end infinite;
           margin-left: 4px;
           border-radius: 2px;
-          -webkit-text-fill-color: #5079F7; /* override gradient transparency */
+          -webkit-text-fill-color: #16a34a; /* override gradient transparency */
         }
 
         @keyframes blink {
@@ -242,7 +241,7 @@ export default function Hero() {
         }
 
         .btn-premium-primary {
-          background: linear-gradient(135deg, #5079F7 0%, #3b5ccc 100%);
+          background: linear-gradient(135deg, #16a34a 0%, #059669 100%);
           color: #ffffff;
           padding: 16px 36px;
           border-radius: 12px;
@@ -254,12 +253,12 @@ export default function Hero() {
           gap: 10px;
           transition: all 0.3s ease;
           border: 1px solid rgba(255, 255, 255, 0.1);
-          box-shadow: 0 10px 25px rgba(80, 121, 247, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+          box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2);
         }
 
         .btn-premium-primary:hover {
           transform: translateY(-3px);
-          box-shadow: 0 15px 35px rgba(80, 121, 247, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+          box-shadow: 0 15px 35px rgba(16, 185, 129, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2);
         }
 
         .btn-premium-secondary {
@@ -368,7 +367,7 @@ export default function Hero() {
           display: flex;
           align-items: center;
           gap: 16px;
-          box-shadow: 0 15px 35px rgba(80, 121, 247, 0.15);
+          box-shadow: 0 15px 35px rgba(16, 185, 129, 0.15);
           z-index: 5;
           animation: popIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
           animation-delay: 1s;
@@ -383,8 +382,8 @@ export default function Hero() {
         .badge-icon {
           width: 48px;
           height: 48px;
-          background: rgba(80, 121, 247, 0.1);
-          color: #5079F7;
+          background: rgba(16, 185, 129, 0.1);
+          color: #16a34a;
           border-radius: 12px;
           display: flex;
           align-items: center;
@@ -501,12 +500,12 @@ export default function Hero() {
           <div className="hero-premium-left">
             <div className="trust-stats-pill">
               <div className="stat-item">
-                <div className="stat-dot blue"></div>
+                <div className="stat-dot green"></div>
                 100K+ Users
               </div>
               <div className="stat-divider"></div>
               <div className="stat-item">
-                <div className="stat-dot purple"></div>
+                <div className="stat-dot orange"></div>
                 4 Verticals
               </div>
               <div className="stat-divider"></div>

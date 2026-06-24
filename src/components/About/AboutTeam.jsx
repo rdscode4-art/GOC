@@ -90,7 +90,7 @@ export default function AboutTeam() {
         .about-team-subtitle {
           font-size: 15px;
           font-weight: 700;
-          color: #5079F7; /* Accent corporate blue */
+          color: #16a34a; /* Accent corporate green */
           text-transform: uppercase;
           letter-spacing: 2px;
           margin-bottom: 15px;
@@ -128,8 +128,8 @@ export default function AboutTeam() {
 
         .about-team-card:hover {
           transform: translateY(-5px);
-          border-color: #5079F7;
-          box-shadow: 0 15px 35px rgba(80, 121, 247, 0.15);
+          border-color: #16a34a;
+          box-shadow: 0 15px 35px rgba(16, 185, 129, 0.15);
         }
 
         /* Glowing highlight mesh in card on hover */
@@ -140,7 +140,7 @@ export default function AboutTeam() {
           left: -50%;
           width: 200%;
           height: 200%;
-          background: radial-gradient(circle, rgba(80, 121, 247, 0.05) 0%, transparent 60%);
+          background: radial-gradient(circle, rgba(16, 185, 129, 0.05) 0%, transparent 60%);
           pointer-events: none;
           opacity: 0;
           transition: opacity 0.3s ease;
@@ -155,7 +155,7 @@ export default function AboutTeam() {
         .about-team-avatar {
           width: 90px;
           height: 90px;
-          background: linear-gradient(135deg, #5079F7 0%, #3861df 100%);
+          background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
           color: #ffffff;
           font-size: 28px;
           font-weight: 800;
@@ -165,7 +165,7 @@ export default function AboutTeam() {
           justify-content: center;
           margin: 0 auto 24px;
           border: 4px solid #ffffff;
-          box-shadow: 0 8px 20px rgba(80, 121, 247, 0.25);
+          box-shadow: 0 8px 20px rgba(16, 185, 129, 0.25);
           position: relative;
           z-index: 2;
           transition: transform 0.4s ease;
@@ -207,8 +207,8 @@ export default function AboutTeam() {
         .about-team-social-btn {
           width: 36px;
           height: 36px;
-          background-color: rgba(80, 121, 247, 0.08);
-          border: 1px solid rgba(80, 121, 247, 0.2);
+          background-color: rgba(16, 185, 129, 0.08);
+          border: 1px solid rgba(16, 185, 129, 0.2);
           border-radius: 50%;
           display: flex;
           align-items: center;
@@ -219,11 +219,11 @@ export default function AboutTeam() {
         }
 
         .about-team-social-btn:hover {
-          background-color: #5079F7;
-          border-color: #5079F7;
+          background-color: #16a34a;
+          border-color: #16a34a;
           color: #ffffff;
           transform: translateY(-2px);
-          box-shadow: 0 4px 12px rgba(80, 121, 247, 0.3);
+          box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
         }
 
         .about-team-social-icon {
@@ -255,8 +255,8 @@ export default function AboutTeam() {
         .coming-soon-icon {
           width: 64px;
           height: 64px;
-          background: rgba(80, 121, 247, 0.08);
-          color: #5079F7;
+          background: rgba(16, 185, 129, 0.08);
+          color: #16a34a;
           border-radius: 50%;
           display: flex;
           align-items: center;

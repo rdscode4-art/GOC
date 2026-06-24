@@ -103,7 +103,7 @@ export default function AboutTestimonials() {
         .daltech-testimonials-subtitle {
           font-size: 15px;
           font-weight: 700;
-          color: #5079F7; /* Accent corporate blue */
+          color: #16a34a; /* Accent corporate green */
           text-transform: uppercase;
           letter-spacing: 2px;
           display: flex;
@@ -119,7 +119,7 @@ export default function AboutTestimonials() {
           display: inline-block;
           width: 30px;
           height: 2px;
-          background-color: #5079F7;
+          background-color: #16a34a;
         }
 
         .daltech-testimonials-title {
@@ -174,23 +174,23 @@ export default function AboutTestimonials() {
           box-shadow: 0 10px 30px rgba(15, 23, 42, 0.02);
         }
 
-        /* Featured Card: Vibrant solid Blue */
+        /* Featured Card: Vibrant solid green */
         .daltech-testimonial-card.featured-card {
-          background-color: #5079F7; /* Custom theme corporate blue color code */
+          background-color: #16a34a; /* Custom theme corporate green color code */
           color: #ffffff;
-          box-shadow: 0 15px 40px rgba(80, 121, 247, 0.25);
-          border: 1px solid #5079F7;
+          box-shadow: 0 15px 40px rgba(16, 185, 129, 0.25);
+          border: 1px solid #16a34a;
         }
 
         .daltech-testimonial-card.standard-card:hover {
           transform: translateY(-5px);
           box-shadow: 0 15px 35px rgba(15, 23, 42, 0.06);
-          border-color: rgba(80, 121, 247, 0.2);
+          border-color: rgba(16, 185, 129, 0.2);
         }
 
         .daltech-testimonial-card.featured-card:hover {
           transform: translateY(-5px);
-          box-shadow: 0 20px 45px rgba(80, 121, 247, 0.35);
+          box-shadow: 0 20px 45px rgba(16, 185, 129, 0.35);
         }
 
         /* Offset Corner Brackets for Standard Cards matching screenshot */
@@ -200,8 +200,8 @@ export default function AboutTestimonials() {
           left: -10px;
           width: 40px;
           height: 40px;
-          border-top: 2.5px solid #5079F7;
-          border-left: 2.5px solid #5079F7;
+          border-top: 2.5px solid #16a34a;
+          border-left: 2.5px solid #16a34a;
           pointer-events: none;
           transition: all 0.3s ease;
         }
@@ -212,8 +212,8 @@ export default function AboutTestimonials() {
           right: -10px;
           width: 40px;
           height: 40px;
-          border-bottom: 2.5px solid #5079F7;
-          border-right: 2.5px solid #5079F7;
+          border-bottom: 2.5px solid #16a34a;
+          border-right: 2.5px solid #16a34a;
           pointer-events: none;
           transition: all 0.3s ease;
         }
@@ -242,7 +242,7 @@ export default function AboutTestimonials() {
         }
 
         .standard-card .daltech-quote-mark {
-          color: rgba(80, 121, 247, 0.1); /* Soft corporate blue quotation watermark */
+          color: rgba(16, 185, 129, 0.1); /* Soft corporate green quotation watermark */
         }
 
         .featured-card .daltech-quote-mark {
@@ -295,7 +295,7 @@ export default function AboutTestimonials() {
         }
 
         .standard-card .daltech-testimonial-role {
-          color: #5079F7; /* Corporate blue accent role */
+          color: #16a34a; /* Corporate green accent role */
         }
 
         .featured-card .daltech-testimonial-role {
@@ -309,7 +309,7 @@ export default function AboutTestimonials() {
           transform: translateY(-50%);
           width: 48px;
           height: 48px;
-          background-color: #5079F7;
+          background-color: #16a34a;
           border: none;
           border-radius: 50%;
           display: flex;
@@ -318,12 +318,12 @@ export default function AboutTestimonials() {
           color: #ffffff;
           cursor: pointer;
           z-index: 10;
-          box-shadow: 0 4px 15px rgba(80, 121, 247, 0.35);
+          box-shadow: 0 4px 15px rgba(16, 185, 129, 0.35);
           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .daltech-slider-btn:hover {
-          background-color: #3861df;
+          background-color: #15803d;
           transform: translateY(-50%) scale(1.08);
           box-shadow: 0 6px 20px rgba(56, 97, 223, 0.5);
         }

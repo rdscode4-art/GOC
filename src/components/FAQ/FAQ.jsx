@@ -97,7 +97,7 @@ export default function FAQ() {
         .daltech-faq-subtitle {
           font-size: 15px;
           font-weight: 700;
-          color: #5079F7; /* Theme corporate blue accent */
+          color: #16a34a; /* Theme corporate green accent */
           text-transform: uppercase;
           letter-spacing: 2px;
           display: flex;
@@ -108,7 +108,7 @@ export default function FAQ() {
         }
 
         .daltech-faq-subtitle-bracket {
-          color: #5079F7;
+          color: #16a34a;
           font-weight: 800;
           font-size: 16px;
         }
@@ -143,13 +143,13 @@ export default function FAQ() {
 
         .daltech-faq-item:hover {
           transform: translateY(-2px);
-          border-color: #5079F7; /* Highlight border on hover */
+          border-color: #16a34a; /* Highlight border on hover */
           box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
         }
 
         /* Active Item highlights */
         .daltech-faq-item.active {
-          border-color: #5079F7;
+          border-color: #16a34a;
           background-color: #ffffff;
           box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
         }
@@ -179,18 +179,18 @@ export default function FAQ() {
         }
 
         .daltech-faq-item:hover .daltech-faq-question {
-          color: #5079F7; /* Corporate blue color on hover */
+          color: #16a34a; /* Corporate green color on hover */
         }
 
         .daltech-faq-item.active .daltech-faq-question {
-          color: #5079F7;
+          color: #16a34a;
         }
 
         /* Arrow Box Container */
         .daltech-faq-icon-box {
           width: 44px;
           height: 44px;
-          background-color: #5079F7; /* Accent corporate blue matching mockup */
+          background-color: #16a34a; /* Accent corporate green matching mockup */
           border-radius: 6px;
           display: flex;
           align-items: center;
@@ -200,12 +200,12 @@ export default function FAQ() {
         }
 
         .daltech-faq-item:hover .daltech-faq-icon-box {
-          background-color: #3861df;
+          background-color: #15803d;
           transform: scale(1.05);
         }
 
         .daltech-faq-item.active .daltech-faq-icon-box {
-          background-color: #0a2d45;
+          background-color: #16a34a;
           transform: rotate(180deg);
         }
 

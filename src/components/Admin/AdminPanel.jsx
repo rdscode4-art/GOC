@@ -229,7 +229,7 @@ export default function AdminPanel() {
       if (type === 'services') initialData = { title: '', subtitle: '', hashRoute: '' };
       else if (type === 'stats') initialData = { value: '', unit: '', label: '' };
       else if (type === 'skills') initialData = { name: '', percentage: 80 };
-      else if (type === 'certificates') initialData = { id: '', title: '', authority: '', regNo: '', date: '', scope: '', status: '', badgeColor: '#5079F7', hasPreview: true, previewImg: '', aspectRatio: '1/1', iconKey: '' };
+      else if (type === 'certificates') initialData = { id: '', title: '', authority: '', regNo: '', date: '', scope: '', status: '', badgeColor: '#16a34a', hasPreview: true, previewImg: '', aspectRatio: '1/1', iconKey: '' };
       else if (type === 'testimonials') initialData = { text: '', name: '', role: '' };
       else if (type === 'products') initialData = { id: '', title: '', location: '', badge: '', desc: '', price: '', type: '', time: 'Daily service', owner: '', ownerLocation: '', category: 'digital', coverKey: '', avatarKey: 'default' };
       else if (type === 'blogs') initialData = { title: '', category: '', excerpt: '', image: '', date: new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }), readTime: '5 min read', author: { name: '', avatar: '', role: '' }, content: '' };
@@ -273,7 +273,7 @@ export default function AdminPanel() {
             backdrop-filter: blur(10px);
             border-radius: 20px;
             box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
-            border: 1px solid rgba(80, 121, 247, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.15);
             padding: 40px;
             width: 100%;
             max-width: 440px;
@@ -288,7 +288,7 @@ export default function AdminPanel() {
             letter-spacing: -0.5px;
           }
           .login-logo span {
-            color: #5079F7;
+            color: #16a34a;
           }
           .login-subtitle {
             font-size: 14px;
@@ -320,8 +320,8 @@ export default function AdminPanel() {
             outline: none;
           }
           .form-group input:focus {
-            border-color: #5079F7;
-            box-shadow: 0 0 0 3px rgba(80, 121, 247, 0.15);
+            border-color: #16a34a;
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
           }
           .error-msg {
             background-color: #fef2f2;
@@ -334,7 +334,7 @@ export default function AdminPanel() {
             font-weight: 500;
           }
           .login-btn {
-            background: linear-gradient(135deg, #5079F7 0%, #3b5ccc 100%);
+            background: linear-gradient(135deg, #16a34a 0%, #059669 100%);
             color: white;
             border: none;
             padding: 14px;
@@ -344,11 +344,11 @@ export default function AdminPanel() {
             cursor: pointer;
             width: 100%;
             transition: all 0.3s;
-            box-shadow: 0 4px 12px rgba(80, 121, 247, 0.25);
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
           }
           .login-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(80, 121, 247, 0.35);
+            box-shadow: 0 6px 18px rgba(16, 185, 129, 0.35);
           }
           .login-btn:disabled {
             opacity: 0.7;
@@ -421,7 +421,7 @@ export default function AdminPanel() {
           align-items: center;
           gap: 10px;
         }
-        .toast-success { background-color: #10b981; }
+        .toast-success { background-color: #16a34a; }
         .toast-error { background-color: #ef4444; }
         
         @keyframes slideUp {
@@ -437,14 +437,14 @@ export default function AdminPanel() {
           display: flex;
           justify-content: space-between;
           align-items: center;
-          border-bottom: 2px solid #5079F7;
+          border-bottom: 2px solid #16a34a;
         }
         .admin-header-logo {
           font-size: 20px;
           font-weight: 800;
           letter-spacing: -0.5px;
         }
-        .admin-header-logo span { color: #5079F7; }
+        .admin-header-logo span { color: #16a34a; }
         
         .admin-profile-section {
           display: flex;
@@ -452,13 +452,13 @@ export default function AdminPanel() {
           gap: 16px;
         }
         .admin-username-badge {
-          background-color: rgba(80, 121, 247, 0.2);
-          color: #8ba6fa;
+          background-color: rgba(16, 185, 129, 0.2);
+          color: #34d399;
           padding: 6px 12px;
           border-radius: 8px;
           font-size: 13px;
           font-weight: 700;
-          border: 1px solid rgba(80,121,247,0.3);
+          border: 1px solid rgba(16, 185, 129,0.3);
         }
         .logout-btn {
           background-color: transparent;
@@ -514,9 +514,9 @@ export default function AdminPanel() {
           color: white;
         }
         .sidebar-nav-btn.active {
-          background-color: #5079F7;
+          background-color: #16a34a;
           color: white;
-          box-shadow: 0 4px 12px rgba(80, 121, 247, 0.2);
+          box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
         }
 
         /* Content Area */
@@ -539,7 +539,7 @@ export default function AdminPanel() {
           letter-spacing: -0.5px;
         }
         .add-new-btn {
-          background-color: #5079F7;
+          background-color: #16a34a;
           color: white;
           border: none;
           padding: 10px 20px;
@@ -547,12 +547,12 @@ export default function AdminPanel() {
           font-weight: 700;
           cursor: pointer;
           font-size: 14px;
-          box-shadow: 0 4px 10px rgba(80,121,247,0.25);
+          box-shadow: 0 4px 10px rgba(16, 185, 129,0.25);
           transition: all 0.2s;
         }
         .add-new-btn:hover {
           transform: translateY(-1px);
-          box-shadow: 0 6px 15px rgba(80,121,247,0.35);
+          box-shadow: 0 6px 15px rgba(16, 185, 129,0.35);
         }
 
         /* Overview Tab Cards */
@@ -574,7 +574,7 @@ export default function AdminPanel() {
         .overview-card-val {
           font-size: 32px;
           font-weight: 800;
-          color: #5079F7;
+          color: #16a34a;
           margin-bottom: 4px;
         }
         .overview-card-label {
@@ -632,10 +632,10 @@ export default function AdminPanel() {
           border: none;
         }
         .btn-edit {
-          background-color: #e0e7ff;
-          color: #4f46e5;
+          background-color: #dcfce7;
+          color: #16a34a;
         }
-        .btn-edit:hover { background-color: #c7d2fe; }
+        .btn-edit:hover { background-color: #bbf7d0; }
         
         .btn-delete {
           background-color: #fee2e2;
@@ -721,7 +721,7 @@ export default function AdminPanel() {
           cursor: pointer;
         }
         .btn-submit {
-          background-color: #5079F7;
+          background-color: #16a34a;
           color: white;
           border: none;
           padding: 10px 18px;
@@ -746,7 +746,7 @@ export default function AdminPanel() {
           outline: none;
         }
         .form-input-field:focus {
-          border-color: #5079F7;
+          border-color: #16a34a;
         }
         textarea.form-input-field {
           min-height: 120px;
@@ -764,7 +764,7 @@ export default function AdminPanel() {
         .global-section-card h3 {
           font-size: 16px;
           font-weight: 800;
-          color: #5079F7;
+          color: #16a34a;
           text-transform: uppercase;
           margin-bottom: 16px;
           border-bottom: 1px solid #f1f5f9;
@@ -879,7 +879,7 @@ export default function AdminPanel() {
 
         {/* Dynamic content rendering depending on tab */}
         <div className="admin-main-content">
-          {loading && <div style={{ color: '#5079F7', fontWeight: 700, marginBottom: '20px' }}>Syncing with database...</div>}
+          {loading && <div style={{ color: '#16a34a', fontWeight: 700, marginBottom: '20px' }}>Syncing with database...</div>}
 
           {/* OVERVIEW TAB */}
           {activeTab === 'overview' && (
@@ -1051,7 +1051,7 @@ export default function AdminPanel() {
                   <tbody>
                     {stats.map(s => (
                       <tr key={s._id}>
-                        <td style={{ fontWeight: 800, fontSize: '18px', color: '#5079F7' }}>{s.value}</td>
+                        <td style={{ fontWeight: 800, fontSize: '18px', color: '#16a34a' }}>{s.value}</td>
                         <td style={{ fontWeight: 700 }}>{s.unit}</td>
                         <td>{s.label}</td>
                         <td className="action-cell">
@@ -1090,7 +1090,7 @@ export default function AdminPanel() {
                           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                             <span style={{ fontWeight: 700 }}>{s.percentage}%</span>
                             <div style={{ width: '100px', height: '6px', backgroundColor: '#e2e8f0', borderRadius: '3px' }}>
-                              <div style={{ width: `${s.percentage}%`, height: '100%', backgroundColor: '#5079F7', borderRadius: '3px' }} />
+                              <div style={{ width: `${s.percentage}%`, height: '100%', backgroundColor: '#16a34a', borderRadius: '3px' }} />
                             </div>
                           </div>
                         </td>
@@ -1134,7 +1134,7 @@ export default function AdminPanel() {
                         <td style={{ fontSize: '13px' }}>{c.authority}</td>
                         <td><code>{c.regNo}</code></td>
                         <td>
-                          <span className="status-badge" style={{ backgroundColor: c.badgeColor || '#5079F7', color: 'white' }}>
+                          <span className="status-badge" style={{ backgroundColor: c.badgeColor || '#16a34a', color: 'white' }}>
                             {c.status}
                           </span>
                         </td>
@@ -1221,7 +1221,7 @@ export default function AdminPanel() {
                         </td>
                         <td>{p.location}</td>
                         <td><span style={{ fontSize: '12px', fontWeight: 600 }}>{p.badge}</span></td>
-                        <td style={{ fontWeight: 700, color: '#10b981' }}>{p.price} <span style={{ fontSize: '10px', color: '#64748b', fontWeight: 400 }}>/{p.type}</span></td>
+                        <td style={{ fontWeight: 700, color: '#16a34a' }}>{p.price} <span style={{ fontSize: '10px', color: '#64748b', fontWeight: 400 }}>/{p.type}</span></td>
                         <td>
                           <div style={{ fontSize: '13px', fontWeight: 600 }}>{p.owner}</div>
                           <div style={{ fontSize: '11px', color: '#64748b' }}>{p.ownerLocation}</div>
@@ -1263,7 +1263,7 @@ export default function AdminPanel() {
                           <div style={{ fontWeight: 700 }}>{b.title}</div>
                           <span style={{ fontSize: '12px', color: '#64748b' }}>Read time: {b.readTime}</span>
                         </td>
-                        <td><span className="status-badge" style={{ backgroundColor: '#e0e7ff', color: '#4f46e5' }}>{b.category}</span></td>
+                        <td><span className="status-badge" style={{ backgroundColor: '#dcfce7', color: '#16a34a' }}>{b.category}</span></td>
                         <td>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                             <img src={b.author?.avatar} alt="" style={{ width: '24px', height: '24px', borderRadius: '50%' }} />
@@ -1350,7 +1350,7 @@ export default function AdminPanel() {
                           <td>
                             <span className="status-badge" style={{ 
                               backgroundColor: inq.type === 'contact' ? '#fee2e2' : '#d1fae5', 
-                              color: inq.type === 'contact' ? '#ef4444' : '#10b981' 
+                              color: inq.type === 'contact' ? '#ef4444' : '#16a34a' 
                             }}>
                               {inq.type.toUpperCase()}
                             </span>

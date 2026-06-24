@@ -152,12 +152,12 @@ export default function App() {
         }
 
         ::-webkit-scrollbar-thumb {
-          background: #5079F7;
+          background: #16a34a;
           border-radius: 4px;
         }
 
         ::-webkit-scrollbar-thumb:hover {
-          background: #8ba6fa;
+          background: #34d399;
         }
 
         /* Page transition */

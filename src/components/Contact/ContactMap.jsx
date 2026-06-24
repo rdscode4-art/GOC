@@ -93,7 +93,7 @@ export default function ContactMap() {
           left: 0;
           width: 100%;
           height: 100%;
-          background-image: radial-gradient(rgba(80, 121, 247, 0.08) 1px, transparent 1px);
+          background-image: radial-gradient(rgba(16, 185, 129, 0.08) 1px, transparent 1px);
           background-size: 22px 22px;
           pointer-events: none;
           z-index: 0;
@@ -107,7 +107,7 @@ export default function ContactMap() {
           right: -60px;
           width: 200px;
           height: 200px;
-          background: radial-gradient(circle, rgba(80, 121, 247, 0.12) 0%, transparent 70%);
+          background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, transparent 70%);
           pointer-events: none;
           z-index: 0;
         }
@@ -124,7 +124,7 @@ export default function ContactMap() {
         }
 
         .contact-map-overlay-title span {
-          color: #5079F7;
+          color: #16a34a;
         }
 
         /* Info items list */
@@ -145,19 +145,19 @@ export default function ContactMap() {
         .contact-map-info-icon {
           width: 44px;
           height: 44px;
-          background-color: rgba(80, 121, 247, 0.12);
-          border: 1px solid rgba(80, 121, 247, 0.25);
+          background-color: rgba(16, 185, 129, 0.12);
+          border: 1px solid rgba(16, 185, 129, 0.25);
           border-radius: 10px;
           display: flex;
           align-items: center;
           justify-content: center;
-          color: #5079F7;
+          color: #16a34a;
           flex-shrink: 0;
           transition: all 0.3s ease;
         }
 
         .contact-map-info-item:hover .contact-map-info-icon {
-          background-color: #5079F7;
+          background-color: #16a34a;
           color: #ffffff;
           transform: scale(1.05);
         }
@@ -176,7 +176,7 @@ export default function ContactMap() {
         .contact-map-info-title {
           font-size: 13px;
           font-weight: 700;
-          color: #5079F7;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 0.8px;
         }
@@ -195,14 +195,14 @@ export default function ContactMap() {
         }
 
         .contact-map-info-value a:hover {
-          color: #5079F7;
+          color: #16a34a;
         }
 
         /* Bottom gold accent bar */
         .contact-map-overlay-bar {
           margin-top: auto;
           height: 3px;
-          background: linear-gradient(to right, #5079F7, transparent);
+          background: linear-gradient(to right, #16a34a, transparent);
           border-radius: 2px;
           position: relative;
           z-index: 2;
@@ -243,7 +243,7 @@ export default function ContactMap() {
       <section className="contact-map-section">
         <div className="contact-map-container">
 
-          {/* Dark Blue Overlay Card */}
+          {/* Dark green Overlay Card */}
           <div className="contact-map-overlay">
             <h3 className="contact-map-overlay-title">
               Let's Get In <span>Touch!</span>

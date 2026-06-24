@@ -55,7 +55,7 @@ export default function RefreshHero() {
           position: absolute;
           left: 0; top: 0;
           width: 5px; height: 100%;
-          background-color: #1E7D32;
+          background-color: #16a34a;
           z-index: 3;
         }
         .rrh-container {
@@ -69,7 +69,7 @@ export default function RefreshHero() {
         .rrh-subt {
           font-size: 13px;
           font-weight: 700;
-          color: #1E7D32;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 3px;
           display: flex;
@@ -80,7 +80,7 @@ export default function RefreshHero() {
         .rrh-subt-line {
           display: inline-block;
           width: 30px; height: 2px;
-          background: #1E7D32;
+          background: #16a34a;
           border-radius: 2px;
         }
         .rrh-title {
@@ -102,7 +102,7 @@ export default function RefreshHero() {
         .rrh-crumbs a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.25s; }
         .rrh-crumbs a:hover { color: #fff; }
         .rrh-sep { color: rgba(255,255,255,0.3); }
-        .rrh-active { color: #1E7D32; font-weight: 700; }
+        .rrh-active { color: #16a34a; font-weight: 700; }
         @media(max-width:820px) {
           .rrh-section { height: 280px; }
           .rrh-container { padding: 0 20px; }

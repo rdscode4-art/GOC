@@ -92,7 +92,7 @@ export default function CustomCursor() {
             left: 0;
             width: 8px;
             height: 8px;
-            background-color: #5079F7;
+            background-color: #16a34a;
             border-radius: 50%;
             pointer-events: none;
             z-index: 99999;
@@ -105,7 +105,7 @@ export default function CustomCursor() {
           .custom-cursor-dot.hovered {
             width: 12px;
             height: 12px;
-            background-color: #3861df;
+            background-color: #15803d;
           }
 
           .custom-cursor-dot.active {
@@ -118,7 +118,7 @@ export default function CustomCursor() {
             left: 0;
             width: 36px;
             height: 36px;
-            border: 2px solid rgba(80, 121, 247, 0.4);
+            border: 2px solid rgba(16, 185, 129, 0.4);
             border-radius: 50%;
             pointer-events: none;
             z-index: 99998;
@@ -133,8 +133,8 @@ export default function CustomCursor() {
             height: 54px;
             margin-top: -27px;
             margin-left: -27px;
-            border-color: rgba(80, 121, 247, 0.8);
-            background-color: rgba(80, 121, 247, 0.05);
+            border-color: rgba(16, 185, 129, 0.8);
+            background-color: rgba(16, 185, 129, 0.05);
           }
 
           .custom-cursor-outline.active {
@@ -142,8 +142,8 @@ export default function CustomCursor() {
             height: 30px;
             margin-top: -15px;
             margin-left: -15px;
-            background-color: rgba(80, 121, 247, 0.2);
-            border-color: #5079F7;
+            background-color: rgba(16, 185, 129, 0.2);
+            border-color: #16a34a;
           }
         }
 

@@ -55,7 +55,7 @@ export default function LaundaryHero() {
           position: absolute;
           left: 0; top: 0;
           width: 5px; height: 100%;
-          background-color: #0F172B;
+          background-color: #16a34a;
           z-index: 3;
         }
         .rlh-container {
@@ -69,7 +69,7 @@ export default function LaundaryHero() {
         .rlh-subt {
           font-size: 13px;
           font-weight: 700;
-          color: #0F172B;
+          color: #16a34a;
           text-transform: uppercase;
           letter-spacing: 3px;
           display: flex;
@@ -80,7 +80,7 @@ export default function LaundaryHero() {
         .rlh-subt-line {
           display: inline-block;
           width: 30px; height: 2px;
-          background: #0F172B;
+          background: #16a34a;
           border-radius: 2px;
         }
         .rlh-title {
@@ -102,7 +102,7 @@ export default function LaundaryHero() {
         .rlh-crumbs a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.25s; }
         .rlh-crumbs a:hover { color: #fff; }
         .rlh-sep { color: rgba(255,255,255,0.3); }
-        .rlh-active { color: #0F172B; font-weight: 700; }
+        .rlh-active { color: #16a34a; font-weight: 700; }
         @media(max-width:820px) {
           .rlh-section { height: 280px; }
           .rlh-container { padding: 0 20px; }
