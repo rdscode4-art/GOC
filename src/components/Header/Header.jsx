@@ -553,18 +553,18 @@ export default function Header({ currentPage }) {
             display: none; /* Hide horizontal nav and CTA button on mobile */
           }
           .daltech-logo-img {
-            height: 60px;
-            transform: scale(1.3);
+            height: 70px;
+            transform: scale(1.6);
             transform-origin: left center;
-            margin-top: 5px;
-            margin-left: -5px;
+            margin-top: 8px;
+            margin-left: 0px;
           }
           .daltech-navbar.is-sticky .daltech-logo-img {
-            height: 55px;
-            transform: scale(1.2);
+            height: 65px;
+            transform: scale(1.5);
             transform-origin: left center;
-            margin-top: 5px;
-            margin-left: -5px;
+            margin-top: 8px;
+            margin-left: 0px;
           }
         }
       `}</style>
