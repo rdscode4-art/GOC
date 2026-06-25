@@ -224,8 +224,8 @@ export default function Properties() {
             <svg viewBox="0 0 100 100" className="cover-svg-layer">
               <defs>
                 <linearGradient id="m-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stopColor="#0a4223" />
-                  <stop offset="100%" stopColor="#178547" />
+                  <stop offset="0%" stopColor="#16a34a" />
+                  <stop offset="100%" stopColor="#15803d" />
                 </linearGradient>
               </defs>
               <rect width="100" height="100" fill="url(#m-grad-1)" />
@@ -238,7 +238,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#178547" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -267,7 +267,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#178547" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -296,7 +296,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#178547" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -324,7 +324,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#178547" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -351,7 +351,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#178547" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -378,7 +378,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#178547" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -402,8 +402,8 @@ export default function Properties() {
             <svg viewBox="0 0 100 100" className="cover-svg-layer">
               <defs>
                 <linearGradient id="l-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stopColor="#1e293b" />
-                  <stop offset="100%" stopColor="#0F172B" />
+                  <stop offset="0%" stopColor="#16a34a" />
+                  <stop offset="100%" stopColor="#15803d" />
                 </linearGradient>
               </defs>
               <rect width="100" height="100" fill="url(#l-grad-1)" />
@@ -415,7 +415,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#0F172B" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -443,7 +443,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#0F172B" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -471,7 +471,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#0F172B" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -498,7 +498,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#0F172B" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -525,7 +525,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#0F172B" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -554,7 +554,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#0F172B" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -578,8 +578,8 @@ export default function Properties() {
             <svg viewBox="0 0 100 100" className="cover-svg-layer">
               <defs>
                 <linearGradient id="r-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stopColor="#1b5e20" />
-                  <stop offset="100%" stopColor="#1E7D32" />
+                  <stop offset="0%" stopColor="#16a34a" />
+                  <stop offset="100%" stopColor="#15803d" />
                 </linearGradient>
               </defs>
               <rect width="100" height="100" fill="url(#r-grad-1)" />
@@ -590,7 +590,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#1E7D32" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -620,7 +620,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#1E7D32" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -650,7 +650,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#1E7D32" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -679,7 +679,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#1E7D32" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -708,7 +708,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#1E7D32" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -737,7 +737,7 @@ export default function Properties() {
         ),
         ownerAvatar: (
           <svg viewBox="0 0 100 100" className="owner-avatar-svg">
-            <circle cx="50" cy="50" r="50" fill="#1E7D32" />
+            <circle cx="50" cy="50" r="50" fill="#16a34a" />
             <circle cx="50" cy="40" r="20" fill="#ffffff" />
             <path d="M20 80 C20 60, 80 60, 80 80" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" />
           </svg>
@@ -901,23 +901,23 @@ export default function Properties() {
 
         /* Active Tab Mobility Style (Theme Green '#178547') */
         .daltech-switcher-btn.active-mobility {
-          background-color: #178547;
+          background-color: #16a34a;
           color: #ffffff;
-          box-shadow: 0 4px 15px rgba(23, 133, 71, 0.25);
+          box-shadow: 0 4px 15px rgba(22, 163, 74, 0.25);
         }
 
         /* Active Tab Laundary Style */
         .daltech-switcher-btn.active-laundary {
-          background-color: #0F172B;
+          background-color: #16a34a;
           color: #ffffff;
-          box-shadow: 0 4px 15px rgba(15, 23, 43, 0.25);
+          box-shadow: 0 4px 15px rgba(22, 163, 74, 0.25);
         }
 
         /* Active Tab Refresh Style (Theme Red/Orange '#1E7D32') */
         .daltech-switcher-btn.active-refresh {
-          background-color: #1E7D32;
+          background-color: #16a34a;
           color: #ffffff;
-          box-shadow: 0 4px 15px rgba(30, 125, 50, 0.25);
+          box-shadow: 0 4px 15px rgba(22, 163, 74, 0.25);
         }
 
         /* High Fidelity Listings Card Grid */
@@ -1142,7 +1142,7 @@ export default function Properties() {
         }
 
         .property-category-badge.digital-badge {
-          background-color: rgba(59, 130, 246, 0.15);
+          background-color: rgba(16, 185, 129, 0.15);
           color: #16a34a; /* green badge for Digital Seva */
         }
 
@@ -1157,8 +1157,8 @@ export default function Properties() {
         }
 
         .property-category-badge.refresh-badge {
-          background-color: rgba(239, 68, 68, 0.15);
-          color: #ef4444; /* Orange/Red badge for Refresh India */
+          background-color: rgba(16, 185, 129, 0.15);
+          color: #16a34a; /* Corporate green badge for Refresh India */
         }
 
         .property-card-description {

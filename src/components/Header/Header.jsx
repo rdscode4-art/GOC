@@ -130,7 +130,7 @@ export default function Header({ currentPage }) {
         }
 
         .daltech-navbar-container {
-          max-width: 1300px;
+          max-width: 1380px;
           width: 100%;
           margin: 0 auto;
           padding: 0 40px;

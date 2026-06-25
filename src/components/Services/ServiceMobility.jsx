@@ -60,13 +60,12 @@ export default function ServiceMobility() {
   });
 
   React.useEffect(() => {
-    fetch('http://localhost:5000/api/content')
+    fetch('http://localhost:5000/api/content?sectionId=service-mobility')
       .then(res => res.json())
       .then(data => {
-        const block = data.find(c => c.sectionId === 'service-mobility');
-        if (block && block.data) {
-          if (block.data.items) setServices(block.data.items);
-          if (block.data.header) setHeaderData(block.data.header);
+        if (data) {
+          if (data.items) setServices(data.items);
+          if (data.header) setHeaderData(data.header);
         }
       })
       .catch(err => console.error(err));

@@ -13,7 +13,7 @@ export default function HomeCTA() {
         }
 
         .home-cta-container {
-          max-width: 1200px;
+          max-width: 1300px;
           margin: 0 auto;
           background: linear-gradient(135deg, #065f46 0%, #16a34a 100%);
           border-radius: 32px;

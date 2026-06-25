@@ -522,7 +522,7 @@ export default function AdminPanel() {
         /* Content Area */
         .admin-main-content {
           padding: 40px;
-          max-width: 1200px;
+          max-width: 1300px;
           width: 100%;
           margin: 0 auto;
         }

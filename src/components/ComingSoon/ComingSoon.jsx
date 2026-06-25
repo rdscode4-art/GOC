@@ -18,7 +18,7 @@ export default function ComingSoon() {
         }
 
         .daltech-coming-soon-container {
-          max-width: 1200px;
+          max-width: 1300px;
           margin: 0 auto;
           position: relative;
           z-index: 2;

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import heroImgDefault from '../../assets/01.png';
+import heroImgDefault from '../../assets/02.png';
 import heroImgMobility from '../../assets/mobility_cabs_bikes.png';
 import heroImgLaundry from '../../assets/laundry_machine_iron.png';
 import heroImgDigital from '../../assets/tech_collaboration.png';
@@ -16,16 +16,15 @@ export default function Hero() {
   });
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/content')
+    fetch('http://localhost:5000/api/content?sectionId=home-hero')
       .then(res => res.json())
       .then(data => {
-        const heroBlock = data.find(c => c.page === 'home' && c.section === 'hero');
-        if (heroBlock && heroBlock.data) {
+        if (data) {
           setHeroData({
-            title: heroBlock.data.title || "One Vision.",
-            highlight: "Four Businesses.",
-            subtitle: "Endless Possibilities.",
-            desc: heroBlock.data.desc || "RiDeal Group brings innovation, technology, and convenience directly to your fingertips."
+            title: data.title || "One Vision.",
+            highlight: data.highlight || "Four Businesses.",
+            subtitle: data.subtitle || "Endless Possibilities.",
+            desc: data.desc || "RiDeal Group brings innovation, technology, and convenience directly to your fingertips. From scaling your digital presence to daily cab bookings, modern laundry care, and premium food delivery, we power your everyday needs."
           });
         }
       })
@@ -135,7 +134,7 @@ export default function Hero() {
         }
 
         .hero-premium-container {
-          max-width: 1350px;
+          max-width: 1300px;
           margin: 0 auto;
           width: 100%;
           display: grid;

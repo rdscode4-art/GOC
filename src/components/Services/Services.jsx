@@ -35,15 +35,14 @@ export default function Services() {
   const [serviceItems, setServiceItems] = React.useState(fallbackServiceItems);
 
   React.useEffect(() => {
-    fetch('http://localhost:5000/api/content')
+    fetch('http://localhost:5000/api/content?sectionId=services-grid')
       .then(res => res.json())
       .then(data => {
-        const block = data.find(c => c.sectionId === 'services-grid');
-        if (block && block.data && block.data.items) {
-          setServiceItems(block.data.items);
+        if (data) {
+          if (data.items) setServiceItems(data.items);
         }
       })
-      .catch(err => console.error(err));
+      .catch(err => console.error("Error fetching services", err));
   }, []);
 
   const renderIcon = (iconKey) => {

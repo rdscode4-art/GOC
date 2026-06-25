@@ -374,7 +374,7 @@ export default function Footer() {
           <div className="daltech-footer-grid">
             {/* Column 1 - About */}
             <div className="daltech-footer-column">
-              <img src={logo} alt="RiDeal Group" style={{ height: '70px', transform: 'scale(1.8)', transformOrigin: 'left center', marginBottom: '15px', objectFit: 'contain' }} />
+              <img src={logo} alt="RiDeal Group" style={{ height: '70px', transform: 'scale(1.8)', transformOrigin: 'left center', marginBottom: '15px', objectFit: 'contain', filter: 'drop-shadow(0px 0px 15px rgba(255, 255, 255, 0.8)) drop-shadow(0px 0px 5px rgba(255, 255, 255, 1))' }} />
               <span className="daltech-footer-desc">Address</span>
               <p className="daltech-footer-address">
                 3rd floor, No. 59/60, E Block, Noida Sector 3, Noida, Uttar Pradesh 201301
